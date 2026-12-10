@@ -1,0 +1,1001 @@
+level,index_in_level,simplified,traditional,pinyin,english,part_of_speech
+1,1,爱,愛,ài,to love; to like,verb
+1,2,吧,吧,ba,(suggestion/question particle),particle
+1,3,八,八,bā,eight,numeral
+1,4,爸爸,爸爸,bàba,father; dad,noun
+1,5,百,百,bǎi,hundred,numeral
+1,6,白天,白天,báitiān,daytime; day,noun
+1,7,半,半,bàn,half,numeral
+1,8,包子,包子,bāozi,baozi; steamed stuffed bun,noun
+1,9,杯子,杯子,bēizi,cup; glass,noun
+1,10,本,本,běn,(measure word for books and other bound volumes),measure word
+1,11,边,邊,biān,side; edge,noun
+1,12,病,病,bìng,illness; disease; to fall ill,noun
+1,13,不,不,bù,no; not,adverb
+1,14,不客气,不客氣,bú kèqi,you're welcome; don't mention it,expression
+1,15,不要,不要,búyào,don't; must not,adverb
+1,16,菜,菜,cài,vegetable; dish (of food),noun
+1,17,茶,茶,chá,tea,noun
+1,18,唱,唱,chàng,to sing,verb
+1,19,超市,超市,chāoshì,supermarket,noun
+1,20,车,車,chē,car; vehicle,noun
+1,21,吃,吃,chī,to eat,verb
+1,22,穿,穿,chuān,to wear; to put on,verb
+1,23,出租车,出租車,chūzūchē,taxi,noun
+1,24,大,大,dà,big; large; older,adjective
+1,25,打电话,打電話,dǎ diànhuà,to make a phone call,expression
+1,26,大家,大家,dàjiā,everyone,pronoun
+1,27,到,到,dào,to arrive; to reach; to (a place),verb
+1,28,大学,大學,dàxué,university; college,noun
+1,29,大学生,大學生,dàxuéshēng,university student,noun
+1,30,的,的,de,(possessive/attributive particle),particle
+1,31,第,第,dì,(ordinal number prefix),expression
+1,32,店,店,diàn,shop; store; inn,noun
+1,33,点,點,diǎn,o'clock; a little (a measure of time or quantity),measure word
+1,34,电话,電話,diànhuà,telephone; phone call,noun
+1,35,电脑,電腦,diànnǎo,computer,noun
+1,36,电视,電視,diànshì,television; TV,noun
+1,37,电影,電影,diànyǐng,movie; film,noun
+1,38,电影院,電影院,diànyǐngyuàn,cinema; movie theater,noun
+1,39,弟弟,弟弟,dìdi,younger brother,noun
+1,40,东西,東西,dōngxi,thing; stuff,noun
+1,41,都,都,dōu,all; both,adverb
+1,42,读,讀,dú,to read; to study,verb
+1,43,对,對,duì,right; correct; toward,adjective
+1,44,对不起,對不起,duìbuqǐ,sorry; excuse me,verb
+1,45,多,多,duō,many; much; a lot,adjective
+1,46,多少,多少,duōshao,how many; how much,pronoun
+1,47,读书,讀書,dúshū,to read; to study; to attend school,verb
+1,48,二,二,èr,two,numeral
+1,49,儿子,兒子,érzi,son,noun
+1,50,饭,飯,fàn,cooked rice; meal,noun
+1,51,饭店,飯店,fàndiàn,restaurant; hotel,noun
+1,52,房间,房間,fángjiān,room,noun
+1,53,非常,非常,fēicháng,very; extremely,adverb
+1,54,飞机,飛機,fēijī,airplane,noun
+1,55,分,分,fēn,minute; cent; to divide,measure word
+1,56,分钟,分鐘,fēnzhōng,minute,measure word
+1,57,高兴,高興,gāoxìng,happy; glad,adjective
+1,58,个,個,gè,(general measure word),measure word
+1,59,歌,歌,gē,song,noun
+1,60,哥哥,哥哥,gēge,older brother,noun
+1,61,给,給,gěi,to give; for; to,verb
+1,62,公司,公司,gōngsī,company; firm,noun
+1,63,工作,工作,gōngzuò,to work; job; work,verb
+1,64,狗,狗,gǒu,dog,noun
+1,65,贵,貴,guì,expensive; precious,adjective
+1,66,国,國,guó,country; nation,noun
+1,67,还,還,hái,still; yet; even more,adverb
+1,68,孩子,孩子,háizi,child,noun
+1,69,汉语,漢語,Hànyǔ,Chinese language,noun
+1,70,汉字,漢字,Hànzì,Chinese character,noun
+1,71,号,號,hào,number; day of a month,noun
+1,72,好,好,hǎo,good; well; OK,adjective
+1,73,好吃,好吃,hǎochī,tasty; delicious,adjective
+1,74,好看,好看,hǎokàn,good-looking; nice-looking,adjective
+1,75,好听,好聽,hǎotīng,pleasant to hear,adjective
+1,76,好玩儿,好玩兒,hǎowánr,fun; amusing,adjective
+1,77,和,和,hé,and; with; peace,conjunction
+1,78,喝,喝,hē,to drink,verb
+1,79,很,很,hěn,very; quite,adverb
+1,80,后,後,hòu,back; behind; after,noun
+1,81,回,回,huí,to return; to go back; to answer,verb
+1,82,会,會,huì,can; to know how to,verb
+1,83,火车,火車,huǒchē,train,noun
+1,84,几,幾,jǐ,how many; several; a few,pronoun
+1,85,家,家,jiā,home; family; (measure word for households/businesses),noun
+1,86,见,見,jiàn,to see; to meet,verb
+1,87,件,件,jiàn,"(measure word for items, clothes, events)",measure word
+1,88,叫,叫,jiào,to call; to be called; to shout,verb
+1,89,饺子,餃子,jiǎozi,dumpling,noun
+1,90,家人,家人,jiārén,family member,noun
+1,91,鸡蛋,雞蛋,jīdàn,chicken egg,noun
+1,92,姐姐,姐姐,jiějie,older sister,noun
+1,93,今年,今年,jīnnián,this year,noun
+1,94,今天,今天,jīntiān,today,noun
+1,95,九,九,jiǔ,nine,numeral
+1,96,觉得,覺得,juéde,to feel; to think,verb
+1,97,开,開,kāi,to open; to turn on; to drive,verb
+1,98,开车,開車,kāichē,to drive a car,verb
+1,99,看,看,kàn,to look; to watch; to read,verb
+1,100,看病,看病,kànbìng,to see a doctor,verb
+1,101,看见,看見,kànjiàn,to see; to catch sight of,verb
+1,102,课,課,kè,class; lesson; course,noun
+1,103,可以,可以,kěyǐ,can; may; able to,verb
+1,104,口,口,kǒu,mouth; (measure word for people),noun
+1,105,块,塊,kuài,piece; chunk; (measure word for money),measure word
+1,106,来,來,lái,to come,verb
+1,107,老师,老師,lǎoshī,teacher,noun
+1,108,了,了,le,(completed action / change of state particle),particle
+1,109,冷,冷,lěng,cold,adjective
+1,110,里,里,lǐ,inside; interior,noun
+1,111,两,兩,liǎng,two; both; a couple of,numeral
+1,112,零,零,líng,zero,numeral
+1,113,六,六,liù,six,numeral
+1,114,吗,嗎,ma,(yes-no question particle),particle
+1,115,卖,賣,mài,to sell,verb
+1,116,买,買,mǎi,to buy,verb
+1,117,妈妈,媽媽,māma,mom; mother,noun
+1,118,忙,忙,máng,busy,adjective
+1,119,猫,貓,māo,cat,noun
+1,120,没关系,沒關係,méi guānxi,it doesn't matter; no problem,expression
+1,121,妹妹,妹妹,mèimei,younger sister,noun
+1,122,没事,沒事,méishì,it's nothing; never mind; to have nothing to do,verb
+1,123,没有,没有,méiyǒu,to not have; there is not; (negates past actions),adverb
+1,124,们,們,men,(plural marker for pronouns and people),expression
+1,125,面包,麵包,miànbāo,bread,noun
+1,126,面条儿,麵條兒,miàntiáor,noodles,noun
+1,127,米饭,米飯,mǐfàn,cooked rice,noun
+1,128,明年,明年,míngnián,next year,noun
+1,129,明天,明天,míngtiān,tomorrow,noun
+1,130,名字,名字,míngzi,name,noun
+1,131,那,那,nà,that; then,pronoun
+1,132,哪,哪,nǎ,which; how,pronoun
+1,133,那边,那邊,nàbiān,over there,pronoun
+1,134,那个,那個,nàge,that one; that,pronoun
+1,135,哪个,哪個,nǎge,which one; which,pronoun
+1,136,那里,那裡,nàlǐ,there; that place,pronoun
+1,137,哪里,哪裡,nǎlǐ,where,pronoun
+1,138,男,男,nán,male,adjective
+1,139,男朋友,男朋友,nánpéngyou,boyfriend,noun
+1,140,那儿,那兒,nàr,there,pronoun
+1,141,哪儿,哪兒,nǎr,where,pronoun
+1,142,那些,那些,nàxiē,those,pronoun
+1,143,哪些,哪些,nǎxiē,which ones,pronoun
+1,144,呢,呢,ne,(question/continuation particle),particle
+1,145,能,能,néng,can; to be able to,verb
+1,146,你,你,nǐ,you,pronoun
+1,147,你好,你好,nǐ hǎo,hello; hi,expression
+1,148,年,年,nián,year,noun
+1,149,你们,你們,nǐmen,you (plural),pronoun
+1,150,您,您,nín,you (polite),pronoun
+1,151,牛奶,牛奶,niúnǎi,milk,noun
+1,152,女,女,nǚ,female; woman,adjective
+1,153,女儿,女兒,nǚ'ér,daughter,noun
+1,154,女朋友,女朋友,nǚpéngyou,girlfriend,noun
+1,155,女士,女士,nǚshì,lady; madam; Ms,noun
+1,156,朋友,朋友,péngyou,friend,noun
+1,157,便宜,便宜,piányi,cheap; inexpensive,adjective
+1,158,漂亮,漂亮,piàoliang,pretty; beautiful,adjective
+1,159,苹果,蘋果,píngguǒ,apple,noun
+1,160,七,七,qī,seven,numeral
+1,161,前,前,qián,front; before; ahead,noun
+1,162,钱,錢,qián,money,noun
+1,163,千,千,qiān,thousand,numeral
+1,164,起床,起床,qǐchuáng,to get up; to get out of bed,verb
+1,165,请,請,qǐng,please; to invite; to ask,verb
+1,166,请问,請問,qǐngwèn,excuse me; may I ask,verb
+1,167,去,去,qù,to go,verb
+1,168,去年,去年,qùnián,last year,noun
+1,169,热,熱,rè,hot,adjective
+1,170,人,人,rén,person; people,noun
+1,171,认识,認識,rènshi,to know; to recognize,verb
+1,172,日,日,rì,day; sun,noun
+1,173,三,三,sān,three,numeral
+1,174,上,上,shàng,up; above; previous,noun
+1,175,上班,上班,shàngbān,to go to work,verb
+1,176,商店,商店,shāngdiàn,store; shop,noun
+1,177,上课,上課,shàngkè,to attend class; to begin class,verb
+1,178,上午,上午,shàngwǔ,morning,noun
+1,179,上学,上學,shàngxué,to go to school,verb
+1,180,少,少,shǎo,few; little,adjective
+1,181,谁,誰,shéi,who,pronoun
+1,182,生病,生病,shēngbìng,to fall ill; to get sick,verb
+1,183,什么,什麼,shénme,what,pronoun
+1,184,十,十,shí,ten,numeral
+1,185,事,事,shì,matter; thing; affair,noun
+1,186,是,是,shì,to be (is/am/are),verb
+1,187,时候,時候,shíhou,time; moment,noun
+1,188,时间,時間,shíjiān,time; period,noun
+1,189,手机,手機,shǒujī,cell phone; mobile phone,noun
+1,190,书,書,shū,book,noun
+1,191,书店,書店,shūdiàn,bookstore,noun
+1,192,睡,睡,shuì,to sleep,verb
+1,193,水,水,shuǐ,water,noun
+1,194,水果,水果,shuǐguǒ,fruit,noun
+1,195,睡觉,睡覺,shuìjiào,to sleep; to go to bed,verb
+1,196,说,說,shuō,to speak; to say,verb
+1,197,说话,說話,shuōhuà,to speak; to talk,verb
+1,198,四,四,sì,four,numeral
+1,199,岁,歲,suì,year (of age); years old,measure word
+1,200,他,他,tā,he; him,pronoun
+1,201,它,它,tā,it,pronoun
+1,202,她,她,tā,she; her,pronoun
+1,203,太,太,tài,too; very; extremely,adverb
+1,204,他们,他們,tāmen,they; them,pronoun
+1,205,它们,它們,tāmen,they; them (animals/objects),pronoun
+1,206,她们,她們,tāmen,they; them (females),pronoun
+1,207,天,天,tiān,day; sky,noun
+1,208,天气,天氣,tiānqì,weather,noun
+1,209,听,聽,tīng,to listen; to hear,verb
+1,210,听见,聽見,tīngjiàn,to hear,verb
+1,211,同学,同學,tóngxué,classmate; fellow student,noun
+1,212,外,外,wài,outside; foreign,noun
+1,213,外边,外邊,wàibian,outside,noun
+1,214,玩,玩,wán,to play; to have fun,verb
+1,215,晚,晚,wǎn,late; evening,adjective
+1,216,晚饭,晚飯,wǎnfàn,dinner; supper,noun
+1,217,晚上,晚上,wǎnshang,evening; night,noun
+1,218,喂,喂,wèi,hello (on the phone); hey,interjection
+1,219,问,問,wèn,to ask,verb
+1,220,问题,問題,wèntí,question; problem,noun
+1,221,我,我,wǒ,I; me,pronoun
+1,222,我们,我們,wǒmen,we; us,pronoun
+1,223,五,五,wǔ,five,numeral
+1,224,午饭,午飯,wǔfàn,lunch,noun
+1,225,下,下,xià,down; below; next,noun
+1,226,下雨,下雨,xià yǔ,to rain,expression
+1,227,下班,下班,xiàbān,to finish work; to get off work,verb
+1,228,下课,下課,xiàkè,to finish class; to get out of class,verb
+1,229,想,想,xiǎng,to think; to want; to miss,verb
+1,230,先生,先生,xiānsheng,Mr.; sir; gentleman; husband,noun
+1,231,现在,現在,xiànzài,now; at present,noun
+1,232,小,小,xiǎo,small; little; young,adjective
+1,233,小朋友,小朋友,xiǎopéngyǒu,child; kid,noun
+1,234,小时,小時,xiǎoshí,hour,noun
+1,235,小学,小學,xiǎoxué,elementary school; primary school,noun
+1,236,小学生,小學生,xiǎoxuéshēng,primary school student,noun
+1,237,下午,下午,xiàwǔ,afternoon,noun
+1,238,写,寫,xiě,to write,verb
+1,239,些,些,xiē,(measure word: some; a few),measure word
+1,240,谢谢,謝謝,xièxie,thank you; thanks,verb
+1,241,喜欢,喜歡,xǐhuan,to like; to be fond of,verb
+1,242,新,新,xīn,new,adjective
+1,243,星期,星期,xīngqī,week,noun
+1,244,星期日,星期日,xīngqīrì,Sunday,noun
+1,245,星期天,星期天,xīngqītiān,Sunday,noun
+1,246,休息,休息,xiūxi,to rest,verb
+1,247,学,學,xué,to learn; to study,verb
+1,248,雪,雪,xuě,snow,noun
+1,249,学生,學生,xuéshēng,student,noun
+1,250,学习,學習,xuéxí,to study; to learn,verb
+1,251,学校,學校,xuéxiào,school,noun
+1,252,要,要,yào,to want; to need; will,verb
+1,253,也,也,yě,also; too,adverb
+1,254,一,一,yī,one,numeral
+1,255,一半,一半,yíbàn,half,numeral
+1,256,一点儿,一點兒,yìdiǎnr,a little; a bit,adverb
+1,257,衣服,衣服,yīfu,clothes,noun
+1,258,医生,醫生,yīshēng,doctor,noun
+1,259,一下,一下,yíxià,"a bit; (briefly, after a verb)",expression
+1,260,一些,一些,yìxiē,some; a few,expression
+1,261,医院,醫院,yīyuàn,hospital,noun
+1,262,椅子,椅子,yǐzi,chair,noun
+1,263,有,有,yǒu,to have; there is,verb
+1,264,有的,有的,yǒude,some,pronoun
+1,265,有些,有些,yǒuxiē,some; somewhat,pronoun
+1,266,有点儿,有点儿,yǒudiǎnr,a bit; somewhat (before adjective),adverb
+1,267,雨,雨,yǔ,rain,noun
+1,268,元,元,yuán,yuan (currency unit),measure word
+1,269,月,月,yuè,month; moon,noun
+1,270,再,再,zài,again; once more,adverb
+1,271,在,在,zài,to be at; in; (progressive aspect marker),verb
+1,272,再见,再見,zàijiàn,goodbye; see you again,verb
+1,273,早,早,zǎo,early; morning,adjective
+1,274,早饭,早飯,zǎofàn,breakfast,noun
+1,275,早上,早上,zǎoshang,early morning,noun
+1,276,怎么,怎麼,zěnme,how; why; what,pronoun
+1,277,怎么样,怎麼樣,zěnmeyàng,how about; how is it,pronoun
+1,278,找,找,zhǎo,to look for; to find,verb
+1,279,这,這,zhè,this; these,pronoun
+1,280,这边,這邊,zhèbiān,this side; here,pronoun
+1,281,这个,這個,zhège,this; this one,pronoun
+1,282,这里,這裡,zhèlǐ,here,pronoun
+1,283,真,真,zhēn,really; truly; real,adverb
+1,284,正在,正在,zhèngzài,(in the process of); currently,adverb
+1,285,这儿,這兒,zhèr,here,pronoun
+1,286,这些,這些,zhèxiē,these,pronoun
+1,287,只,隻,zhī,"(measure word for animals, one of a pair)",measure word
+1,288,知道,知道,zhīdào,to know,verb
+1,289,中国,中國,Zhōngguó,China,noun
+1,290,中文,中文,Zhōngwén,Chinese language,noun
+1,291,中午,中午,zhōngwǔ,noon; midday,noun
+1,292,中学,中學,zhōngxué,middle school,noun
+1,293,中学生,中學生,zhōngxuéshēng,middle-school student,noun
+1,294,住,住,zhù,to live; to stay; to reside,verb
+1,295,桌子,桌子,zhuōzi,table; desk,noun
+1,296,字,字,zì,character; word,noun
+1,297,坐,坐,zuò,"to sit; to take (a bus, plane)",verb
+1,298,做,做,zuò,to do; to make,verb
+1,299,做饭,做飯,zuò fàn,to cook; to prepare a meal,expression
+1,300,昨天,昨天,zuótiān,yesterday,noun
+2,1,啊,啊,a,sentence-final particle expressing affirmation or emphasis,particle
+2,2,爱好,愛好,àihào,hobby; to be fond of; interest,noun
+2,3,白色,白色,báisè,white; the color white,noun
+2,4,班,班,bān,class; team; work shift,noun
+2,5,帮,幫,bāng,to help; to assist,verb
+2,6,帮忙,幫忙,bāngmáng,to help; to lend a hand,verb
+2,7,包,包,bāo,bag; to wrap; to include,noun
+2,8,本子,本子,běnzi,notebook; book,noun
+2,9,比,比,bǐ,to compare; than; ratio,preposition
+2,10,笔,筆,bǐ,pen; writing implement; brushstroke,noun
+2,11,别,別,bié,don't (used to prohibit or advise against an action),adverb
+2,12,不好意思,不好意思,bù hǎoyìsi,embarrassed; sorry; excuse me,expression
+2,13,不错,不錯,búcuò,not bad; pretty good; correct,adjective
+2,14,长,長,cháng,long (in length or duration),adjective
+2,15,车站,車站,chēzhàn,station; bus stop,noun
+2,16,出,出,chū,to go out; to come out; to produce,verb
+2,17,床,床,chuáng,bed,noun
+2,18,出国,出國,chūguó,to go abroad,verb
+2,19,出来,出來,chūlái,to come out; (after a verb) indicating completion or emergence,verb
+2,20,出门,出門,chūmén,to go out; to leave home,verb
+2,21,出去,出去,chūqù,to go out,verb
+2,22,词,詞,cí,word; term,noun
+2,23,次,次,cì,time; occasion; next in sequence,measure word
+2,24,从,從,cóng,from; through; to follow,preposition
+2,25,从小,從小,cóngxiǎo,from childhood; from a young age,adverb
+2,26,错,錯,cuò,wrong; mistake,adjective
+2,27,打,打,dǎ,"to hit; to strike; to play (ball, cards)",verb
+2,28,打车,打車,dǎchē,to take a taxi,verb
+2,29,打开,打開,dǎkāi,to open; to turn on,verb
+2,30,但,但,dàn,but; however,conjunction
+2,31,但是,但是,dànshì,but; however,conjunction
+2,32,得,得,de,structural particle linking a verb to a complement of degree or result,particle
+2,33,地,地,de,adverbial particle; -ly,particle
+2,34,等,等,děng,to wait; class; rank; etc.,verb
+2,35,点,點,diǎn,to touch; to tap; to order (food),verb
+2,36,地铁,地鐵,dìtiě,subway; underground railway,noun
+2,37,动,動,dòng,to move; to act,verb
+2,38,懂,懂,dǒng,to understand,verb
+2,39,饭馆,飯館,fànguǎn,restaurant,noun
+2,40,飞,飛,fēi,to fly,verb
+2,41,高,高,gāo,tall; high,adjective
+2,42,告诉,告訴,gàosu,to tell; to inform,verb
+2,43,高中,高中,gāozhōng,senior high school,noun
+2,44,跟,跟,gēn,with; to follow; heel,preposition
+2,45,个子,個子,gèzi,height; stature; build,noun
+2,46,公交车,公交車,gōngjiāochē,public bus,noun
+2,47,过,過,guo,(aspect particle) indicating a past experience,particle
+2,48,过,過,guò,to cross; to pass; to go through,verb
+2,49,过来,過來,guòlái,to come over; to manage,verb
+2,50,过年,過年,guònián,to celebrate the New Year,verb
+2,51,过去,過去,guòqù,to go over; to go across; to pass,verb
+2,52,还是,還是,háishi,still; or; had better,adverb
+2,53,黑色,黑色,hēisè,black; the color black,noun
+2,54,红茶,紅茶,hóngchá,black tea,noun
+2,55,红色,紅色,hóngsè,red; the color red,noun
+2,56,后面,後面,hòumiàn,behind; the back; the rear,noun
+2,57,画,畫,huà,to draw; to paint; painting,verb
+2,58,花,花,huā,to spend (money/time); to cost,verb
+2,59,花,花,huā,flower,noun
+2,60,坏,壞,huài,bad; broken; spoiled,adjective
+2,61,回来,回來,huílái,to come back; to return,verb
+2,62,回去,回去,huíqù,to go back; to return,verb
+2,63,间,間,jiān,between; among; (measure word for rooms),measure word
+2,64,教,教,jiāo,to teach,verb
+2,65,教室,教室,jiàoshì,classroom,noun
+2,66,机场,機場,jīchǎng,airport,noun
+2,67,记得,記得,jìde,to remember,verb
+2,68,介绍,介紹,jièshào,to introduce; introduction,verb
+2,69,进,進,jìn,to enter; to advance,verb
+2,70,近,近,jìn,near; close,adjective
+2,71,经常,經常,jīngcháng,often; frequently,adverb
+2,72,进来,進來,jìnlái,to come in,verb
+2,73,进去,進去,jìnqù,to go in,verb
+2,74,机票,機票,jīpiào,plane ticket,noun
+2,75,就,就,jiù,then; at once; only,adverb
+2,76,酒店,酒店,jiǔdiàn,hotel,noun
+2,77,咖啡,咖啡,kāfēi,coffee,noun
+2,78,开始,開始,kāishǐ,to begin; to start; beginning,verb
+2,79,开学,開學,kāixué,to start school; to begin a new term,verb
+2,80,考,考,kǎo,to test; to take an exam,verb
+2,81,考试,考試,kǎoshì,to take an exam; exam,verb
+2,82,可能,可能,kěnéng,possible; maybe; possibility,adjective
+2,83,快,快,kuài,fast; quick; soon,adjective
+2,84,快乐,快樂,kuàilè,happy; joyful,adjective
+2,85,快要,快要,kuàiyào,about to; nearly,adverb
+2,86,裤子,褲子,kùzi,trousers; pants,noun
+2,87,篮球,籃球,lánqiú,basketball,noun
+2,88,累,累,lèi,tired; weary,adjective
+2,89,离,離,lí,to leave; away from; distant from,verb
+2,90,里面,裡面,lǐmiàn,inside; interior,noun
+2,91,楼,樓,lóu,building; floor; storey,noun
+2,92,路,路,lù,road; route; journey,noun
+2,93,绿茶,綠茶,lǜchá,green tea,noun
+2,94,绿色,綠色,lǜsè,green; the color green,noun
+2,95,路上,路上,lùshang,on the road; on the way,noun
+2,96,旅游,旅遊,lǚyóu,to travel; tourism; trip,verb
+2,97,慢,慢,màn,slow,adjective
+2,98,每,每,měi,each; every,pronoun
+2,99,没意思,沒意思,méi yìsi,boring; of no interest,expression
+2,100,门,門,mén,door; gate,noun
+2,101,门口,門口,ménkǒu,doorway; entrance,noun
+2,102,门票,門票,ménpiào,entrance ticket; admission ticket,noun
+2,103,面,面,miàn,face; side; surface; noodles; flour,noun
+2,104,名,名,míng,name; famous; (measure word for people),noun
+2,105,拿,拿,ná,to hold; to take; to grasp,verb
+2,106,奶茶,奶茶,nǎichá,milk tea,noun
+2,107,奶奶,奶奶,nǎinai,grandma; paternal grandmother,noun
+2,108,那么,那麼,nàme,like that; in that way; so,pronoun
+2,109,男孩儿,男孩兒,nánháir,boy,noun
+2,110,那样,那樣,nàyàng,that kind; that sort; like that,pronoun
+2,111,鸟,鳥,niǎo,bird,noun
+2,112,女孩儿,女孩兒,nǚháir,girl,noun
+2,113,旁边,旁邊,pángbiān,side; beside,noun
+2,114,跑,跑,pǎo,to run,verb
+2,115,跑步,跑步,pǎobù,to run; to jog,verb
+2,116,票,票,piào,ticket; ballot,noun
+2,117,前面,前面,qiánmiàn,in front; ahead; the front,noun
+2,118,起来,起來,qǐlái,to get up; to stand up; (verb complement) indicating start or upward motion,verb
+2,119,晴,晴,qíng,clear; fine (weather),adjective
+2,120,球,球,qiú,ball; sphere,noun
+2,121,妻子,妻子,qīzi,wife,noun
+2,122,让,讓,ràng,to let; to allow; to yield,verb
+2,123,肉,肉,ròu,meat; flesh,noun
+2,124,商场,商場,shāngchǎng,shopping mall; department store,noun
+2,125,上来,上來,shànglái,to come up; to approach,verb
+2,126,上面,上面,shàngmiàn,above; on top of; the top,noun
+2,127,上去,上去,shàngqù,to go up,verb
+2,128,上网,上網,shàngwǎng,to go online; to use the internet,verb
+2,129,生日,生日,shēngrì,birthday,noun
+2,130,身体,身體,shēntǐ,body; health,noun
+2,131,时,時,shí,time; hour; when,noun
+2,132,事情,事情,shìqing,matter; affair; thing,noun
+2,133,手,手,shǒu,hand,noun
+2,134,手表,手錶,shǒubiǎo,wristwatch,noun
+2,135,书包,書包,shūbāo,schoolbag; backpack,noun
+2,136,舒服,舒服,shūfu,comfortable; feeling well,adjective
+2,137,送,送,sòng,to give (as gift); to deliver; to see off,verb
+2,138,虽然,雖然,suīrán,although; even though,conjunction
+2,139,所以,所以,suǒyǐ,therefore; so,conjunction
+2,140,疼,疼,téng,sore; to hurt; to love dearly,adjective
+2,141,题,題,tí,topic; question; problem,noun
+2,142,踢,踢,tī,to kick,verb
+2,143,条,條,tiáo,measure word for long thin things; item; article,measure word
+2,144,跳舞,跳舞,tiàowǔ,to dance,verb
+2,145,头,頭,tóu,head; top; end,noun
+2,146,外国,外國,wàiguó,foreign country,noun
+2,147,外面,外面,wàimiàn,outside; exterior,noun
+2,148,完,完,wán,to finish; to be over; complete,verb
+2,149,万,萬,wàn,ten thousand,numeral
+2,150,忘,忘,wàng,to forget,verb
+2,151,往,往,wǎng,towards; to go to; past,preposition
+2,152,网上,網上,wǎngshang,online; on the internet,noun
+2,153,位,位,wèi,(polite measure word for people),measure word
+2,154,为什么,為什麼,wèi shénme,why,expression
+2,155,洗,洗,xǐ,to wash,verb
+2,156,下来,下來,xiàlái,to come down; (verb complement) indicating downward motion or completion,verb
+2,157,下面,下面,xiàmiàn,below; under; the following,noun
+2,158,笑,笑,xiào,to laugh; to smile,verb
+2,159,小孩儿,小孩兒,xiǎoháir,child; kid,noun
+2,160,小时候,小時候,xiǎoshíhou,in one's childhood,noun
+2,161,下去,下去,xiàqù,to go down; to continue,verb
+2,162,姓,姓,xìng,family name; surname; to be surnamed,noun
+2,163,姓名,姓名,xìngmíng,full name; surname and given name,noun
+2,164,洗手间,洗手間,xǐshǒujiān,toilet; restroom; washroom,noun
+2,165,希望,希望,xīwàng,to hope; hope; wish,verb
+2,166,眼睛,眼睛,yǎnjing,eye,noun
+2,167,颜色,顏色,yánsè,color,noun
+2,168,药,藥,yào,medicine,noun
+2,169,药店,藥店,yàodiàn,pharmacy,noun
+2,170,爷爷,爺爺,yéye,grandpa; paternal grandfather,noun
+2,171,一会儿,一會兒,yíhuìr,a moment; a while; in a moment,expression
+2,172,已经,已經,yǐjīng,already,adverb
+2,173,阴,陰,yīn,overcast; cloudy; shady,adjective
+2,174,因为,因為,yīnwèi,because; since,conjunction
+2,175,一起,一起,yìqǐ,together; in the same place,adverb
+2,176,意思,意思,yìsi,meaning; idea; opinion,noun
+2,177,游,游,yóu,to swim,verb
+2,178,右,右,yòu,right; right-hand side,noun
+2,179,有意思,有意思,yǒu yìsi,interesting; enjoyable; fun,expression
+2,180,右边,右邊,yòubian,right side; to the right,noun
+2,181,有时,有時,yǒushí,sometimes; at times,adverb
+2,182,游泳,游泳,yóuyǒng,to swim; swimming,verb
+2,183,鱼,魚,yú,fish,noun
+2,184,远,遠,yuǎn,far; distant,adjective
+2,185,运动,運動,yùndòng,sports; exercise; to exercise,verb
+2,186,站,站,zhàn,station; stop,noun
+2,187,丈夫,丈夫,zhàngfu,husband,noun
+2,188,着,著,zhe,aspect particle indicating a continuing action or state,particle
+2,189,这么,這麼,zhème,so; this way; like this,pronoun
+2,190,正,正,zhèng,straight; upright; just (at a moment),adverb
+2,191,这样,這樣,zhèyàng,this way; such; like this,pronoun
+2,192,周,週,zhōu,week; circle; circumference,noun
+2,193,准备,準備,zhǔnbèi,to prepare; preparation; to intend,verb
+2,194,自己,自己,zìjǐ,oneself; one's own,pronoun
+2,195,走,走,zǒu,to walk; to go; to leave,verb
+2,196,走路,走路,zǒulù,to walk; to go on foot,verb
+2,197,最,最,zuì,most; -est; to the highest degree,adverb
+2,198,左,左,zuǒ,left; left-hand side,noun
+2,199,左边,左邊,zuǒbian,left side; to the left,noun
+2,200,足球,足球,zúqiú,soccer; football,noun
+3,1,矮,矮,ǎi,short (in height); low,adjective
+3,2,爱人,愛人,àiren,spouse; husband or wife,noun
+3,3,安静,安靜,ānjìng,quiet; peaceful; calm,adjective
+3,4,安全,安全,ānquán,safe; secure; safety,adjective
+3,5,阿姨,阿姨,āyí,aunt; auntie (term of address for a woman of one's parents' generation),noun
+3,6,把,把,bǎ,to hold; to grasp; classifier for objects with handles,measure word
+3,7,办,辦,bàn,to handle; to deal with; to manage,verb
+3,8,搬,搬,bān,to move; to relocate; to carry,verb
+3,9,办法,辦法,bànfǎ,way; method; means,noun
+3,10,办公室,辦公室,bàngōngshì,office,noun
+3,11,帮助,幫助,bāngzhù,to help; to assist; assistance,verb
+3,12,班级,班級,bānjí,class (in school); grade,noun
+3,13,搬家,搬家,bānjiā,to move house; to relocate,verb
+3,14,半天,半天,bàntiān,half a day; a long while,noun
+3,15,饱,飽,bǎo,full (after eating); satisfied,adjective
+3,16,报纸,報紙,bàozhǐ,newspaper,noun
+3,17,被,被,bèi,(passive-voice marker) by,preposition
+3,18,北,北,běi,north,noun
+3,19,北方,北方,běifāng,north; the north; northern region,noun
+3,20,变,變,biàn,to change; to transform; to become,verb
+3,21,遍,遍,biàn,(measure word for complete repetitions of an action) time; once through,measure word
+3,22,变成,變成,biànchéng,to change into; to turn into; to become,verb
+3,23,变化,變化,biànhuà,to change; to vary; change,verb
+3,24,表演,表演,biǎoyǎn,to perform; performance; show,verb
+3,25,别的,別的,biéde,other; else,pronoun
+3,26,别人,別人,biérén,other people; others,pronoun
+3,27,笔记,筆記,bǐjì,notes; to take notes,noun
+3,28,比较,比較,bǐjiào,to compare; comparatively; relatively,verb
+3,29,笔记本,筆記本,bǐjìběn,notebook; laptop,noun
+3,30,冰,冰,bīng,ice; to chill,noun
+3,31,冰激凌,冰激凌,bīngjīlíng,ice cream,noun
+3,32,病人,病人,bìngrén,sick person; patient,noun
+3,33,宾馆,賓館,bīnguǎn,hotel; guesthouse,noun
+3,34,冰箱,冰箱,bīngxiāng,refrigerator,noun
+3,35,比如,比如,bǐrú,for example; for instance; such as,verb
+3,36,比赛,比賽,bǐsài,competition; match; to compete,noun
+3,37,必须,必須,bìxū,must; have to; necessarily,adverb
+3,38,不同,不同,bùtóng,different; distinct; not the same,adjective
+3,39,不但,不但,búdàn,not only (... but also),conjunction
+3,40,不见,不見,bújiàn,to not see; to be missing; to have disappeared,verb
+3,41,不久,不久,bùjiǔ,not long after; soon; before long,adjective
+3,42,不行,不行,bùxíng,no good; not work; out of the question,verb
+3,43,不用,不用,búyòng,need not; no need to,adverb
+3,44,才,才,cái,only; just; not until; then (after a condition is met),adverb
+3,45,菜单,菜單,càidān,menu,noun
+3,46,参加,參加,cānjiā,to participate; to take part; to join,verb
+3,47,草,草,cǎo,grass; straw; draft,noun
+3,48,草地,草地,cǎodì,lawn; meadow; grassland,noun
+3,49,层,層,céng,layer; floor (of a building); classifier for layers or stories,measure word
+3,50,查,查,chá,to check; to look up; to investigate,verb
+3,51,差,差,chà,to fall short; to lack; poor; not good,adjective
+3,52,差不多,差不多,chàbuduō,almost; nearly; about the same,adjective
+3,53,尝,嘗,cháng,to taste; to try (food); to experience,verb
+3,54,常,常,cháng,often; frequently,adverb
+3,55,常见,常見,chángjiàn,common; commonly seen,adjective
+3,56,常用,常用,chángyòng,in common use; commonly used,adjective
+3,57,常常,常常,chángcháng,often; frequently,adverb
+3,58,成绩,成績,chéngjì,achievement; grades; results,noun
+3,59,城市,城市,chéngshì,city; town,noun
+3,60,衬衫,襯衫,chènshān,shirt; blouse,noun
+3,61,迟到,遲到,chídào,to arrive late; to be late,verb
+3,62,船,船,chuán,boat; ship; vessel,noun
+3,63,出发,出發,chūfā,to set off; to start out; to depart,verb
+3,64,除了,除了,chúle,except for; besides; apart from,preposition
+3,65,春天,春天,chūntiān,spring (season),noun
+3,66,出生,出生,chūshēng,to be born,verb
+3,67,出院,出院,chūyuàn,to leave hospital; to be discharged,verb
+3,68,初中,初中,chūzhōng,junior high school; middle school,noun
+3,69,词典,詞典,cídiǎn,dictionary,noun
+3,70,聪明,聰明,cōngmíng,intelligent; clever; bright,adjective
+3,71,大概,大概,dàgài,probably; approximately; roughly,adverb
+3,72,带,帶,dài,to bring; to carry; to take along; belt,verb
+3,73,蛋糕,蛋糕,dàngāo,cake,noun
+3,74,当然,當然,dāngrán,of course; certainly; naturally,adverb
+3,75,担心,擔心,dānxīn,to worry; to be anxious,verb
+3,76,到处,到處,dàochù,everywhere; in all places,adverb
+3,77,大人,大人,dàren,adult; grown-up,noun
+3,78,打扫,打掃,dǎsǎo,to clean; to sweep,verb
+3,79,打算,打算,dǎsuàn,to plan; to intend; plan,verb
+3,80,大小,大小,dàxiǎo,size; big and small,noun
+3,81,大熊猫,大熊貓,dàxióngmāo,giant panda,noun
+3,82,大衣,大衣,dàyī,overcoat; topcoat,noun
+3,83,得,得,děi,must; have to; need to,verb
+3,84,得,得,dé,to get; to obtain,verb
+3,85,得到,得到,dédào,to get; to obtain; to receive,verb
+3,86,得分,得分,défēn,to score (a point); score,verb
+3,87,的话,的話,dehuà,if (used at the end of a conditional clause),particle
+3,88,灯,燈,dēng,lamp; light; lantern,noun
+3,89,地,地,dì,earth; ground; land; place,noun
+3,90,电,電,diàn,electricity; electric; lightning,noun
+3,91,电梯,電梯,diàntī,elevator; lift; escalator,noun
+3,92,电子书,電子書,diànzǐshū,e-book; electronic book,noun
+3,93,地点,地點,dìdiǎn,place; location; venue,noun
+3,94,地方,地方,dìfang,place; area; local,noun
+3,95,地图,地圖,dìtú,map,noun
+3,96,丢,丟,diū,to lose; to throw; to put aside,verb
+3,97,东,東,dōng,east,noun
+3,98,东北,東北,dōngběi,northeast; Northeast China,noun
+3,99,懂得,懂得,dǒngde,to understand; to know; to comprehend,verb
+3,100,东方,東方,dōngfāng,the East; the Orient; eastern,noun
+3,101,东南,東南,dōngnán,southeast,noun
+3,102,冬天,冬天,dōngtiān,winter,noun
+3,103,动物,動物,dòngwù,animal,noun
+3,104,动物园,動物園,dòngwùyuán,zoo,noun
+3,105,段,段,duàn,paragraph; section; classifier for sections or stretches,measure word
+3,106,短,短,duǎn,short; brief,adjective
+3,107,短裤,短褲,duǎnkù,shorts; short pants,noun
+3,108,锻炼,鍛煉,duànliàn,to exercise; to work out; to train,verb
+3,109,对话,對話,duìhuà,to converse; to have a dialogue,verb
+3,110,饿,餓,è,hungry; to starve,adjective
+3,111,耳朵,耳朵,ěrduo,ear,noun
+3,112,耳机,耳機,ěrjī,headphones; earphones,noun
+3,113,而且,而且,érqiě,moreover; furthermore; in addition,conjunction
+3,114,发,發,fā,to send; to issue; to develop,verb
+3,115,放,放,fàng,to put; to place; to release,verb
+3,116,方便,方便,fāngbiàn,convenient; to facilitate,adjective
+3,117,方便面,方便麵,fāngbiànmiàn,instant noodles,noun
+3,118,方法,方法,fāngfǎ,method; way; technique,noun
+3,119,放假,放假,fàngjià,to have a holiday; to take vacation,verb
+3,120,方向,方向,fāngxiàng,direction; orientation,noun
+3,121,放心,放心,fàngxīn,to feel reassured; to be at ease; don't worry,verb
+3,122,放学,放學,fàngxué,to finish school for the day,verb
+3,123,房子,房子,fángzi,house; building; room,noun
+3,124,发烧,發燒,fāshāo,to have a fever,verb
+3,125,发生,發生,fāshēng,to happen; to occur; to take place,verb
+3,126,发现,發現,fāxiàn,to discover; to find; to notice,verb
+3,127,发展,發展,fāzhǎn,to develop; to expand; development,verb
+3,128,风,風,fēng,wind; style; custom,noun
+3,129,封,封,fēng,to seal; classifier for sealed objects such as letters,measure word
+3,130,分开,分開,fēnkāi,to separate; to part; to split,verb
+3,131,附近,附近,fùjìn,nearby; vicinity; neighborhood,noun
+3,132,夫妻,夫妻,fūqī,husband and wife; married couple,noun
+3,133,服务,服務,fúwù,to serve; service,verb
+3,134,复习,複習,fùxí,to review; to revise,verb
+3,135,该,該,gāi,should; ought to; the (aforementioned),verb
+3,136,干,幹,gàn,to do; to work; to manage,verb
+3,137,感兴趣,感興趣,gǎn xìngqù,to be interested (in),verb
+3,138,感到,感到,gǎndào,to feel; to sense; to perceive,verb
+3,139,刚,剛,gāng,just now; just; barely,adverb
+3,140,刚才,剛才,gāngcái,just now; a moment ago,noun
+3,141,刚刚,剛剛,gānggāng,just now; a moment ago; just,adverb
+3,142,干净,乾淨,gānjìng,clean; neat; tidy,adjective
+3,143,感冒,感冒,gǎnmào,to catch a cold; common cold,noun
+3,144,高铁,高鐵,gāotiě,high-speed rail,noun
+3,145,更,更,gèng,more; even more; still more,adverb
+3,146,根据,根據,gēnjù,according to; based on; basis,preposition
+3,147,公斤,公斤,gōngjīn,kilogram,measure word
+3,148,公园,公園,gōngyuán,park,noun
+3,149,工作日,工作日,gōngzuòrì,workday; weekday,noun
+3,150,刮,颳,guā,to blow (of wind); to scrape; to shave,verb
+3,151,关,關,guān,to close; to shut; to turn off,verb
+3,152,关机,關機,guānjī,to turn off (a device); to shut down,verb
+3,153,关系,關係,guānxì,relation; relationship; connection,noun
+3,154,关心,關心,guānxīn,to care about; to be concerned about,verb
+3,155,关于,關於,guānyú,about; concerning; with regard to,preposition
+3,156,关注,關注,guānzhù,to pay attention to; to follow closely,verb
+3,157,国家,國家,guójiā,country; nation; state,noun
+3,158,过节,過節,guòjié,to celebrate a festival,verb
+3,159,故事,故事,gùshi,story; tale,noun
+3,160,海,海,hǎi,sea; ocean,noun
+3,161,害怕,害怕,hàipà,to be afraid; to be scared,verb
+3,162,好多,好多,hǎoduō,many; a lot of; a great deal,numeral
+3,163,好久,好久,hǎojiǔ,a long time; quite a while,adjective
+3,164,号码,號碼,hàomǎ,number,noun
+3,165,好像,好像,hǎoxiàng,to seem; as if; to look like,verb
+3,166,河,河,hé,river,noun
+3,167,黑板,黑板,hēibǎn,blackboard,noun
+3,168,合适,合適,héshì,suitable; fitting; appropriate,adjective
+3,169,红绿灯,紅綠燈,hónglǜdēng,traffic light,noun
+3,170,后来,後來,hòulái,afterwards; later,noun
+3,171,后年,後年,hòunián,the year after next,noun
+3,172,后天,後天,hòutiān,the day after tomorrow,noun
+3,173,画家,畫家,huàjiā,painter; artist,noun
+3,174,还,還,huán,to return (sth); to give back; to repay,verb
+3,175,换,換,huàn,to exchange; to change; to switch,verb
+3,176,黄色,黃色,huángsè,yellow (color),noun
+3,177,环境,環境,huánjìng,environment; surroundings; circumstances,noun
+3,178,欢迎,歡迎,huānyíng,to welcome; welcome,verb
+3,179,花园,花園,huāyuán,garden,noun
+3,180,回答,回答,huídá,to reply; to answer; answer,verb
+3,181,会议,會議,huìyì,meeting; conference,noun
+3,182,或,或,huò,or; perhaps; maybe,conjunction
+3,183,或者,或者,huòzhě,or; perhaps; maybe,conjunction
+3,184,护照,護照,hùzhào,passport,noun
+3,185,极,極,jí,extremely; exceedingly,adverb
+3,186,急,急,jí,urgent; pressing; anxious,adjective
+3,187,记,記,jì,to record; to remember; to note down,verb
+3,188,季,季,jì,season; quarter (of a year),noun
+3,189,鸡,雞,jī,chicken; fowl,noun
+3,190,加,加,jiā,to add; to increase; plus,verb
+3,191,检查,檢查,jiǎnchá,to examine; to inspect; to check,verb
+3,192,坚持,堅持,jiānchí,to persist in; to persevere; to insist on,verb
+3,193,简单,簡單,jiǎndān,simple; not complicated,adjective
+3,194,讲,講,jiǎng,to speak; to tell; to explain,verb
+3,195,健康,健康,jiànkāng,healthy; health,adjective
+3,196,见面,見面,jiànmiàn,to meet; to see each other,verb
+3,197,检票,檢票,jiǎnpiào,to inspect or check tickets,verb
+3,198,角,角,jiǎo,jiao (a currency unit equal to one tenth of a yuan),measure word
+3,199,脚,腳,jiǎo,foot; leg (of an object); base,noun
+3,200,假期,假期,jiàqī,vacation; holiday period,noun
+3,201,节,節,jié,festival; section; classifier for class periods or segments,measure word
+3,202,借,借,jiè,to borrow; to lend,verb
+3,203,接,接,jiē,to receive; to answer (a call); to meet (sb); to connect,verb
+3,204,街,街,jiē,street,noun
+3,205,结婚,結婚,jiéhūn,to marry; to get married,verb
+3,206,解决,解決,jiějué,to solve; to resolve; to settle,verb
+3,207,姐妹,姐妹,jiěmèi,sisters,noun
+3,208,节目,節目,jiémù,program; show (TV or radio),noun
+3,209,节日,節日,jiérì,holiday; festival,noun
+3,210,结束,結束,jiéshù,to end; to finish; to conclude,verb
+3,211,几乎,幾乎,jīhū,almost; nearly; practically,adverb
+3,212,机会,機會,jīhuì,opportunity; chance,noun
+3,213,季节,季節,jìjié,season,noun
+3,214,斤,斤,jīn,catty (500 g in mainland China),measure word
+3,215,经过,經過,jīngguò,to pass through; to go through; process,verb
+3,216,经理,經理,jīnglǐ,manager; director,noun
+3,217,旧,舊,jiù,old; used; former,adjective
+3,218,久,久,jiǔ,long (of time),adjective
+3,219,酒,酒,jiǔ,alcohol; liquor; wine,noun
+3,220,句,句,jù,sentence; classifier for phrases or sentences,measure word
+3,221,决定,決定,juédìng,to decide; decision,verb
+3,222,句子,句子,jùzi,sentence,noun
+3,223,卡,卡,kǎ,card; to get stuck,noun
+3,224,开花,開花,kāihuā,to bloom; to blossom; to flower,verb
+3,225,开会,開會,kāihuì,to hold a meeting; to attend a meeting,verb
+3,226,开机,開機,kāijī,to turn on (a device); to boot up,verb
+3,227,开心,開心,kāixīn,happy; glad; to have a good time,adjective
+3,228,看来,看來,kànlái,it seems; apparently,verb
+3,229,刻,刻,kè,quarter (of an hour); moment; to carve,measure word
+3,230,可,可,kě,can; may; but; however,conjunction
+3,231,渴,渴,kě,thirsty,adjective
+3,232,可爱,可愛,kě'ài,cute; lovable; adorable,adjective
+3,233,课本,課本,kèběn,textbook,noun
+3,234,客人,客人,kèrén,guest; visitor; customer,noun
+3,235,可是,可是,kěshì,but; however,conjunction
+3,236,课文,課文,kèwén,text (of a lesson),noun
+3,237,空调,空調,kōngtiáo,air conditioning; air conditioner,noun
+3,238,哭,哭,kū,to cry; to weep,verb
+3,239,筷子,筷子,kuàizi,chopsticks,noun
+3,240,矿泉水,礦泉水,kuàngquánshuǐ,mineral water,noun
+3,241,来自,來自,láizì,to come from (a place),verb
+3,242,蓝,藍,lán,blue,adjective
+3,243,老,老,lǎo,old; aged; experienced,adjective
+3,244,老人,老人,lǎorén,old person; the elderly,noun
+3,245,练,練,liàn,to practice; to train; to drill,verb
+3,246,脸,臉,liǎn,face,noun
+3,247,辆,輛,liàng,classifier for vehicles,measure word
+3,248,凉快,涼快,liángkuai,pleasantly cool (of weather),adjective
+3,249,练习,練習,liànxí,to practice; exercise; drill,verb
+3,250,聊,聊,liáo,to chat; to talk casually,verb
+3,251,了解,瞭解,liǎojiě,to understand; to know; to find out about,verb
+3,252,聊天儿,聊天兒,liáotiānr,to chat; to make small talk,verb
+3,253,离开,離開,líkāi,to leave; to depart,verb
+3,254,邻居,鄰居,línjū,neighbor,noun
+3,255,历史,歷史,lìshǐ,history,noun
+3,256,留学,留學,liúxué,to study abroad,verb
+3,257,留学生,留學生,liúxuéshēng,student studying abroad; international student,noun
+3,258,礼物,禮物,lǐwù,gift; present,noun
+3,259,楼梯,樓梯,lóutī,stairs; staircase,noun
+3,260,路边,路邊,lùbiān,roadside; wayside,noun
+3,261,路口,路口,lùkǒu,intersection; crossroads,noun
+3,262,马,馬,mǎ,horse,noun
+3,263,马路,馬路,mǎlù,road; street,noun
+3,264,满意,滿意,mǎnyì,satisfied; pleased,verb
+3,265,毛,毛,máo,hair; fur; mao (1/10 yuan),noun
+3,266,马上,馬上,mǎshàng,at once; right away; immediately,adverb
+3,267,米,米,mǐ,meter (unit of length),measure word
+3,268,面前,面前,miànqián,in front of; before,noun
+3,269,明白,明白,míngbai,to understand; clear; obvious,adjective
+3,270,名单,名單,míngdān,list of names,noun
+3,271,名人,名人,míngrén,celebrity; famous person,noun
+3,272,南,南,nán,south,noun
+3,273,难,難,nán,difficult; hard,adjective
+3,274,南方,南方,nánfāng,south; southern region,noun
+3,275,难过,難過,nánguò,sad; upset; to feel bad,adjective
+3,276,难看,難看,nánkàn,ugly; unsightly,adjective
+3,277,男人,男人,nánrén,man; male,noun
+3,278,男生,男生,nánshēng,male student; boy,noun
+3,279,难题,難題,nántí,difficult problem,noun
+3,280,难听,難聽,nántīng,unpleasant to hear; offensive,adjective
+3,281,年级,年級,niánjí,grade; year (in school),noun
+3,282,年轻,年輕,niánqīng,young,adjective
+3,283,牛,牛,niú,cow; ox; cattle,noun
+3,284,努力,努力,nǔlì,to work hard; to make an effort,verb
+3,285,女人,女人,nǚrén,woman,noun
+3,286,女生,女生,nǚshēng,female student; girl,noun
+3,287,爬,爬,pá,to climb; to crawl,verb
+3,288,怕,怕,pà,to fear; to be afraid of,verb
+3,289,拍照,拍照,pāizhào,to take a photo,verb
+3,290,胖,胖,pàng,fat; plump,adjective
+3,291,盘子,盤子,pánzi,plate; dish; tray,noun
+3,292,啤酒,啤酒,píjiǔ,beer,noun
+3,293,平时,平時,píngshí,ordinarily; in normal times; usually,noun
+3,294,瓶子,瓶子,píngzi,bottle,noun
+3,295,骑,騎,qí,"to ride (a horse, bike etc)",verb
+3,296,起,起,qǐ,to rise; to get up; to start,verb
+3,297,铅笔,鉛筆,qiānbǐ,pencil,noun
+3,298,前年,前年,qiánnián,the year before last,noun
+3,299,前天,前天,qiántiān,the day before yesterday,noun
+3,300,汽车,汽車,qìchē,car; automobile,noun
+3,301,起飞,起飛,qǐfēi,to take off (of aircraft),verb
+3,302,奇怪,奇怪,qíguài,strange; odd; surprising,adjective
+3,303,清楚,清楚,qīngchu,clear; distinct; to understand clearly,adjective
+3,304,请假,請假,qǐngjià,to ask for leave,verb
+3,305,请客,請客,qǐngkè,to treat (to a meal); to host guests,verb
+3,306,其实,其實,qíshí,actually; in fact,adverb
+3,307,其他,其他,qítā,other; the rest,pronoun
+3,308,球场,球場,qiúchǎng,sports field; court; pitch,noun
+3,309,秋天,秋天,qiūtiān,autumn; fall,noun
+3,310,裙子,裙子,qúnzi,skirt,noun
+3,311,然后,然後,ránhòu,then; afterwards; after that,conjunction
+3,312,认得,認得,rènde,to recognize; to know (sb or sth by sight),verb
+3,313,认为,認為,rènwéi,to think; to believe; to consider,verb
+3,314,认真,認真,rènzhēn,serious; conscientious; earnest,adjective
+3,315,热情,熱情,rèqíng,enthusiastic; warm; passionate,adjective
+3,316,容易,容易,róngyì,easy; likely to,adjective
+3,317,如果,如果,rúguǒ,if; in case,conjunction
+3,318,伞,傘,sǎn,umbrella,noun
+3,319,扫,掃,sǎo,to sweep,verb
+3,320,沙发,沙發,shāfā,sofa; couch,noun
+3,321,山,山,shān,mountain; hill,noun
+3,322,上衣,上衣,shàngyī,jacket; upper garment,noun
+3,323,勺子,勺子,sháozi,spoon,noun
+3,324,身边,身邊,shēnbiān,at one's side; beside,noun
+3,325,声,聲,shēng,sound; voice; tone,noun
+3,326,身高,身高,shēngāo,height (of a person),noun
+3,327,生活,生活,shēnghuó,life; to live,noun
+3,328,生气,生氣,shēngqì,to get angry; to be angry,verb
+3,329,声音,聲音,shēngyīn,sound; voice,noun
+3,330,市,市,shì,city; municipality; market,noun
+3,331,试,試,shì,to try; to test; test,verb
+3,332,室,室,shì,room,noun
+3,333,世界,世界,shìjiè,world,noun
+3,334,受,受,shòu,to receive; to accept; to bear,verb
+3,335,瘦,瘦,shòu,thin; slim; lean,adjective
+3,336,收,收,shōu,to receive; to collect; to accept,verb
+3,337,受到,受到,shòudào,to receive; to be subjected to,verb
+3,338,收到,收到,shōudào,to receive; to get,verb
+3,339,树,樹,shù,tree,noun
+3,340,刷,刷,shuā,to brush; to scrub; brush,verb
+3,341,双,雙,shuāng,(measure word for a pair of things) pair,measure word
+3,342,水平,水平,shuǐpíng,level; standard; horizontal,noun
+3,343,叔叔,叔叔,shūshu,uncle (father's younger brother); term of address for a man of one's father's generation,noun
+3,344,数学,數學,shùxué,mathematics,noun
+3,345,四季,四季,sìjì,the four seasons,noun
+3,346,司机,司機,sījī,driver; chauffeur,noun
+3,347,太阳,太陽,tàiyáng,sun; sunshine,noun
+3,348,糖,糖,táng,sugar; candy; sweets,noun
+3,349,特别,特別,tèbié,special; particular; especially,adjective
+3,350,甜,甜,tián,sweet,adjective
+3,351,跳,跳,tiào,to jump; to leap; to hop,verb
+3,352,提高,提高,tígāo,to raise; to improve; to increase,verb
+3,353,挺,挺,tǐng,quite; rather; very,adverb
+3,354,听说,聽說,tīngshuō,to hear (that); it is said that,verb
+3,355,体育,體育,tǐyù,sports; physical education,noun
+3,356,体育馆,體育館,tǐyùguǎn,gymnasium; gym; stadium,noun
+3,357,同事,同事,tóngshì,colleague; co-worker,noun
+3,358,同意,同意,tóngyì,to agree; to consent; to approve,verb
+3,359,头发,頭髮,tóufa,hair (on the head),noun
+3,360,腿,腿,tuǐ,leg,noun
+3,361,突然,突然,tūrán,sudden; abrupt; unexpected,adjective
+3,362,图书馆,圖書館,túshūguǎn,library,noun
+3,363,外地,外地,wàidì,other parts of the country; from elsewhere,noun
+3,364,外卖,外賣,wàimài,takeout; food delivery,noun
+3,365,外语,外語,wàiyǔ,foreign language,noun
+3,366,碗,碗,wǎn,bowl,noun
+3,367,完成,完成,wánchéng,to complete; to accomplish; to finish,verb
+3,368,晚点,晚點,wǎndiǎn,delayed; late (of trains etc),verb
+3,369,忘记,忘記,wàngjì,to forget,verb
+3,370,网球,網球,wǎngqiú,tennis,noun
+3,371,网站,網站,wǎngzhàn,website,noun
+3,372,晚会,晚會,wǎnhuì,evening party; soiree,noun
+3,373,为,為,wèi,for; because of; on behalf of,preposition
+3,374,为了,為了,wèile,for; for the sake of; in order to,preposition
+3,375,卫生间,衛生間,wèishēngjiān,bathroom; toilet; restroom,noun
+3,376,文化,文化,wénhuà,culture; civilization,noun
+3,377,屋子,屋子,wūzi,room,noun
+3,378,西,西,xī,west,noun
+3,379,喜爱,喜愛,xǐ'ài,to like; to love; to be fond of,verb
+3,380,先,先,xiān,first; beforehand; earlier,adverb
+3,381,向,向,xiàng,towards; to face; direction,preposition
+3,382,像,像,xiàng,to resemble; to be like; such as,verb
+3,383,相机,相機,xiàngjī,camera,noun
+3,384,香蕉,香蕉,xiāngjiāo,banana,noun
+3,385,相信,相信,xiāngxìn,to believe; to trust,verb
+3,386,箱子,箱子,xiāngzi,suitcase; box; trunk,noun
+3,387,小区,小區,xiǎoqū,residential community; neighborhood,noun
+3,388,小心,小心,xiǎoxīn,to be careful; to take care,verb
+3,389,校园,校園,xiàoyuán,campus,noun
+3,390,校长,校長,xiàozhǎng,principal; headmaster; (university) president,noun
+3,391,夏天,夏天,xiàtiān,summer,noun
+3,392,西北,西北,xīběi,northwest,noun
+3,393,鞋,鞋,xié,shoe,noun
+3,394,西方,西方,xīfāng,the West; the Occident; western,noun
+3,395,西瓜,西瓜,xīguā,watermelon,noun
+3,396,习惯,習慣,xíguàn,habit; custom; to be used to,noun
+3,397,信,信,xìn,letter (mail); to believe; to trust,noun
+3,398,西南,西南,xīnán,southwest,noun
+3,399,行,行,xíng,to walk; to go; OK; all right,verb
+3,400,行李,行李,xíngli,luggage; baggage,noun
+3,401,兴趣,興趣,xìngqù,interest; hobby,noun
+3,402,心里,心裡,xīnlǐ,in the heart; in the mind,noun
+3,403,新年,新年,xīnnián,New Year,noun
+3,404,新闻,新聞,xīnwén,news,noun
+3,405,新鲜,新鮮,xīnxiān,fresh; novel,adjective
+3,406,信用卡,信用卡,xìnyòngkǎ,credit card,noun
+3,407,休假,休假,xiūjià,to take a vacation; to go on leave,verb
+3,408,洗衣机,洗衣機,xǐyījī,washing machine,noun
+3,409,洗澡,洗澡,xǐzǎo,to bathe; to take a shower,verb
+3,410,选,選,xuǎn,to choose; to select; to elect,verb
+3,411,选择,選擇,xuǎnzé,to choose; to select; choice,verb
+3,412,学期,學期,xuéqī,term; semester,noun
+3,413,需要,需要,xūyào,to need; to require; needs,verb
+3,414,牙,牙,yá,tooth,noun
+3,415,羊,羊,yáng,sheep; goat,noun
+3,416,养,養,yǎng,"to raise (animals, children); to keep (pets); to support",verb
+3,417,要求,要求,yāoqiú,to request; to require; requirement,verb
+3,418,牙刷,牙刷,yáshuā,toothbrush,noun
+3,419,页,頁,yè,page; leaf,measure word
+3,420,一般,一般,yìbān,ordinary; common; general,adjective
+3,421,一边,一邊,yìbiān,one side; on the one hand; (doing one thing) while (doing another),adverb
+3,422,一定,一定,yídìng,certainly; surely; fixed; a certain,adverb
+3,423,一共,一共,yígòng,altogether; in total,adverb
+3,424,以后,以後,yǐhòu,after; later; afterwards,noun
+3,425,一块儿,一塊兒,yíkuàir,together,adverb
+3,426,应该,應該,yīnggāi,should; ought to; must,verb
+3,427,影响,影響,yǐngxiǎng,to influence; to affect; influence,verb
+3,428,银行,銀行,yínháng,bank,noun
+3,429,银行卡,銀行卡,yínhángkǎ,bank card,noun
+3,430,饮料,飲料,yǐnliào,drink; beverage,noun
+3,431,音乐,音樂,yīnyuè,music,noun
+3,432,以前,以前,yǐqián,before; previously; ago,noun
+3,433,以上,以上,yǐshàng,more than; above; over,noun
+3,434,以外,以外,yǐwài,apart from; other than; except for,noun
+3,435,以为,以為,yǐwéi,to think (often mistakenly); to believe,verb
+3,436,以下,以下,yǐxià,below; less than; the following,noun
+3,437,一样,一樣,yíyàng,same; alike; equal,adjective
+3,438,一直,一直,yìzhí,continuously; always; all along,adverb
+3,439,用,用,yòng,to use; to employ; with,verb
+3,440,又,又,yòu,again; also; both ... and ...,adverb
+3,441,有关,有關,yǒuguān,related to; concerning; to have to do with,verb
+3,442,邮件,郵件,yóujiàn,mail; post; email,noun
+3,443,游客,遊客,yóukè,tourist; visitor,noun
+3,444,有名,有名,yǒumíng,famous; well-known,adjective
+3,445,游戏,遊戲,yóuxì,game; to play,noun
+3,446,邮箱,郵箱,yóuxiāng,mailbox; email inbox,noun
+3,447,有用,有用,yǒuyòng,useful,adjective
+3,448,园,園,yuán,garden; park; grounds,noun
+3,449,员,員,yuán,member; person engaged in a field of activity,noun
+3,450,愿意,願意,yuànyì,to be willing; to wish; ready,verb
+3,451,遇到,遇到,yùdào,to meet; to run into; to encounter,verb
+3,452,越,越,yuè,increasingly; the more ... the more ...,adverb
+3,453,月亮,月亮,yuèliang,moon,noun
+3,454,遇见,遇見,yùjiàn,to meet; to come across,verb
+3,455,羽毛球,羽毛球,yǔmáoqiú,badminton; shuttlecock,noun
+3,456,运动会,運動會,yùndònghuì,sports meet; athletic competition,noun
+3,457,运动员,運動員,yùndòngyuán,athlete; sportsperson,noun
+3,458,语言,語言,yǔyán,language,noun
+3,459,雨衣,雨衣,yǔyī,raincoat,noun
+3,460,脏,髒,zāng,dirty; filthy,adjective
+3,461,咱们,咱們,zánmen,we; us (including the listener),pronoun
+3,462,怎么办,怎麼辦,zěnmebàn,what to do; what's to be done,pronoun
+3,463,怎样,怎樣,zěnyàng,how; in what way,pronoun
+3,464,长,長,zhǎng,to grow; to develop,verb
+3,465,张,張,zhāng,classifier for flat objects such as sheets; to open; to spread,measure word
+3,466,照,照,zhào,to shine; to illuminate; according to,verb
+3,467,照顾,照顧,zhàogù,to take care of; to look after,verb
+3,468,着急,著急,zháojí,to worry; to feel anxious; to be in a hurry,adjective
+3,469,照片,照片,zhàopiàn,photograph; picture,noun
+3,470,照相,照相,zhàoxiàng,to take a photograph,verb
+3,471,只,只,zhǐ,only; merely; just,adverb
+3,472,纸,紙,zhǐ,paper,noun
+3,473,只能,只能,zhǐnéng,can only; have no choice but to,verb
+3,474,直到,直到,zhídào,until; up to,verb
+3,475,只是,只是,zhǐshì,merely; only; just,adverb
+3,476,只要,只要,zhǐyào,so long as; provided that; if only,conjunction
+3,477,只有,只有,zhǐyǒu,only; only if; can only,conjunction
+3,478,种,種,zhǒng,kind; type; species; classifier for kinds or types,measure word
+3,479,中,中,zhōng,middle; center; within,noun
+3,480,中间,中間,zhōngjiān,middle; center; between,noun
+3,481,重要,重要,zhòngyào,important; significant,adjective
+3,482,终于,終於,zhōngyú,finally; at last; in the end,adverb
+3,483,周末,週末,zhōumò,weekend,noun
+3,484,主要,主要,zhǔyào,main; principal; major,adjective
+3,485,注意,注意,zhùyì,to pay attention to; to take note of,verb
+3,486,住院,住院,zhùyuàn,to be hospitalized; to stay in hospital,verb
+3,487,子,子,zi,noun suffix (as in 桌子 'table'),expression
+3,488,字典,字典,zìdiǎn,character dictionary,noun
+3,489,自行车,自行車,zìxíngchē,bicycle; bike,noun
+3,490,总,總,zǒng,always; general; overall,adverb
+3,491,总是,總是,zǒngshì,always,adverb
+3,492,嘴,嘴,zuǐ,mouth,noun
+3,493,最好,最好,zuìhǎo,had better; best (as an adverb),adverb
+3,494,最后,最後,zuìhòu,last; final; in the end,noun
+3,495,最近,最近,zuìjìn,recently; lately; nearest,noun
+3,496,做客,做客,zuòkè,to be a guest; to visit,verb
+3,497,作业,作業,zuòyè,homework; assignment; task,noun
+3,498,过去,過去,guòqù,the past; former times,noun
+3,499,会,會,huì,meeting; gathering,noun
+3,500,站,站,zhàn,to stand,verb

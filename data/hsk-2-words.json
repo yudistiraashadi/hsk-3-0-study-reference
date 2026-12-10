@@ -1,0 +1,1808 @@
+{
+  "standard": "HSK 3.0 (Elementary Stage)",
+  "level": 2,
+  "word_count": 200,
+  "source": "https://xuechinese.yudis.dev/hsk/wordlist/hsk-2/",
+  "words": [
+    {
+      "level": 2,
+      "index_in_level": 1,
+      "simplified": "啊",
+      "traditional": "啊",
+      "pinyin": "a",
+      "english": "sentence-final particle expressing affirmation or emphasis",
+      "part_of_speech": "particle"
+    },
+    {
+      "level": 2,
+      "index_in_level": 2,
+      "simplified": "爱好",
+      "traditional": "愛好",
+      "pinyin": "àihào",
+      "english": "hobby; to be fond of; interest",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 3,
+      "simplified": "白色",
+      "traditional": "白色",
+      "pinyin": "báisè",
+      "english": "white; the color white",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 4,
+      "simplified": "班",
+      "traditional": "班",
+      "pinyin": "bān",
+      "english": "class; team; work shift",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 5,
+      "simplified": "帮",
+      "traditional": "幫",
+      "pinyin": "bāng",
+      "english": "to help; to assist",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 6,
+      "simplified": "帮忙",
+      "traditional": "幫忙",
+      "pinyin": "bāngmáng",
+      "english": "to help; to lend a hand",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 7,
+      "simplified": "包",
+      "traditional": "包",
+      "pinyin": "bāo",
+      "english": "bag; to wrap; to include",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 8,
+      "simplified": "本子",
+      "traditional": "本子",
+      "pinyin": "běnzi",
+      "english": "notebook; book",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 9,
+      "simplified": "比",
+      "traditional": "比",
+      "pinyin": "bǐ",
+      "english": "to compare; than; ratio",
+      "part_of_speech": "preposition"
+    },
+    {
+      "level": 2,
+      "index_in_level": 10,
+      "simplified": "笔",
+      "traditional": "筆",
+      "pinyin": "bǐ",
+      "english": "pen; writing implement; brushstroke",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 11,
+      "simplified": "别",
+      "traditional": "別",
+      "pinyin": "bié",
+      "english": "don't (used to prohibit or advise against an action)",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 12,
+      "simplified": "不好意思",
+      "traditional": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "english": "embarrassed; sorry; excuse me",
+      "part_of_speech": "expression"
+    },
+    {
+      "level": 2,
+      "index_in_level": 13,
+      "simplified": "不错",
+      "traditional": "不錯",
+      "pinyin": "búcuò",
+      "english": "not bad; pretty good; correct",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 14,
+      "simplified": "长",
+      "traditional": "長",
+      "pinyin": "cháng",
+      "english": "long (in length or duration)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 15,
+      "simplified": "车站",
+      "traditional": "車站",
+      "pinyin": "chēzhàn",
+      "english": "station; bus stop",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 16,
+      "simplified": "出",
+      "traditional": "出",
+      "pinyin": "chū",
+      "english": "to go out; to come out; to produce",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 17,
+      "simplified": "床",
+      "traditional": "床",
+      "pinyin": "chuáng",
+      "english": "bed",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 18,
+      "simplified": "出国",
+      "traditional": "出國",
+      "pinyin": "chūguó",
+      "english": "to go abroad",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 19,
+      "simplified": "出来",
+      "traditional": "出來",
+      "pinyin": "chūlái",
+      "english": "to come out; (after a verb) indicating completion or emergence",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 20,
+      "simplified": "出门",
+      "traditional": "出門",
+      "pinyin": "chūmén",
+      "english": "to go out; to leave home",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 21,
+      "simplified": "出去",
+      "traditional": "出去",
+      "pinyin": "chūqù",
+      "english": "to go out",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 22,
+      "simplified": "词",
+      "traditional": "詞",
+      "pinyin": "cí",
+      "english": "word; term",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 23,
+      "simplified": "次",
+      "traditional": "次",
+      "pinyin": "cì",
+      "english": "time; occasion; next in sequence",
+      "part_of_speech": "measure word"
+    },
+    {
+      "level": 2,
+      "index_in_level": 24,
+      "simplified": "从",
+      "traditional": "從",
+      "pinyin": "cóng",
+      "english": "from; through; to follow",
+      "part_of_speech": "preposition"
+    },
+    {
+      "level": 2,
+      "index_in_level": 25,
+      "simplified": "从小",
+      "traditional": "從小",
+      "pinyin": "cóngxiǎo",
+      "english": "from childhood; from a young age",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 26,
+      "simplified": "错",
+      "traditional": "錯",
+      "pinyin": "cuò",
+      "english": "wrong; mistake",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 27,
+      "simplified": "打",
+      "traditional": "打",
+      "pinyin": "dǎ",
+      "english": "to hit; to strike; to play (ball, cards)",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 28,
+      "simplified": "打车",
+      "traditional": "打車",
+      "pinyin": "dǎchē",
+      "english": "to take a taxi",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 29,
+      "simplified": "打开",
+      "traditional": "打開",
+      "pinyin": "dǎkāi",
+      "english": "to open; to turn on",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 30,
+      "simplified": "但",
+      "traditional": "但",
+      "pinyin": "dàn",
+      "english": "but; however",
+      "part_of_speech": "conjunction"
+    },
+    {
+      "level": 2,
+      "index_in_level": 31,
+      "simplified": "但是",
+      "traditional": "但是",
+      "pinyin": "dànshì",
+      "english": "but; however",
+      "part_of_speech": "conjunction"
+    },
+    {
+      "level": 2,
+      "index_in_level": 32,
+      "simplified": "得",
+      "traditional": "得",
+      "pinyin": "de",
+      "english": "structural particle linking a verb to a complement of degree or result",
+      "part_of_speech": "particle"
+    },
+    {
+      "level": 2,
+      "index_in_level": 33,
+      "simplified": "地",
+      "traditional": "地",
+      "pinyin": "de",
+      "english": "adverbial particle; -ly",
+      "part_of_speech": "particle"
+    },
+    {
+      "level": 2,
+      "index_in_level": 34,
+      "simplified": "等",
+      "traditional": "等",
+      "pinyin": "děng",
+      "english": "to wait; class; rank; etc.",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 35,
+      "simplified": "点",
+      "traditional": "點",
+      "pinyin": "diǎn",
+      "english": "to touch; to tap; to order (food)",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 36,
+      "simplified": "地铁",
+      "traditional": "地鐵",
+      "pinyin": "dìtiě",
+      "english": "subway; underground railway",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 37,
+      "simplified": "动",
+      "traditional": "動",
+      "pinyin": "dòng",
+      "english": "to move; to act",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 38,
+      "simplified": "懂",
+      "traditional": "懂",
+      "pinyin": "dǒng",
+      "english": "to understand",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 39,
+      "simplified": "饭馆",
+      "traditional": "飯館",
+      "pinyin": "fànguǎn",
+      "english": "restaurant",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 40,
+      "simplified": "飞",
+      "traditional": "飛",
+      "pinyin": "fēi",
+      "english": "to fly",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 41,
+      "simplified": "高",
+      "traditional": "高",
+      "pinyin": "gāo",
+      "english": "tall; high",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 42,
+      "simplified": "告诉",
+      "traditional": "告訴",
+      "pinyin": "gàosu",
+      "english": "to tell; to inform",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 43,
+      "simplified": "高中",
+      "traditional": "高中",
+      "pinyin": "gāozhōng",
+      "english": "senior high school",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 44,
+      "simplified": "跟",
+      "traditional": "跟",
+      "pinyin": "gēn",
+      "english": "with; to follow; heel",
+      "part_of_speech": "preposition"
+    },
+    {
+      "level": 2,
+      "index_in_level": 45,
+      "simplified": "个子",
+      "traditional": "個子",
+      "pinyin": "gèzi",
+      "english": "height; stature; build",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 46,
+      "simplified": "公交车",
+      "traditional": "公交車",
+      "pinyin": "gōngjiāochē",
+      "english": "public bus",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 47,
+      "simplified": "过",
+      "traditional": "過",
+      "pinyin": "guo",
+      "english": "(aspect particle) indicating a past experience",
+      "part_of_speech": "particle"
+    },
+    {
+      "level": 2,
+      "index_in_level": 48,
+      "simplified": "过",
+      "traditional": "過",
+      "pinyin": "guò",
+      "english": "to cross; to pass; to go through",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 49,
+      "simplified": "过来",
+      "traditional": "過來",
+      "pinyin": "guòlái",
+      "english": "to come over; to manage",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 50,
+      "simplified": "过年",
+      "traditional": "過年",
+      "pinyin": "guònián",
+      "english": "to celebrate the New Year",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 51,
+      "simplified": "过去",
+      "traditional": "過去",
+      "pinyin": "guòqù",
+      "english": "to go over; to go across; to pass",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 52,
+      "simplified": "还是",
+      "traditional": "還是",
+      "pinyin": "háishi",
+      "english": "still; or; had better",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 53,
+      "simplified": "黑色",
+      "traditional": "黑色",
+      "pinyin": "hēisè",
+      "english": "black; the color black",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 54,
+      "simplified": "红茶",
+      "traditional": "紅茶",
+      "pinyin": "hóngchá",
+      "english": "black tea",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 55,
+      "simplified": "红色",
+      "traditional": "紅色",
+      "pinyin": "hóngsè",
+      "english": "red; the color red",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 56,
+      "simplified": "后面",
+      "traditional": "後面",
+      "pinyin": "hòumiàn",
+      "english": "behind; the back; the rear",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 57,
+      "simplified": "画",
+      "traditional": "畫",
+      "pinyin": "huà",
+      "english": "to draw; to paint; painting",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 58,
+      "simplified": "花",
+      "traditional": "花",
+      "pinyin": "huā",
+      "english": "to spend (money/time); to cost",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 59,
+      "simplified": "花",
+      "traditional": "花",
+      "pinyin": "huā",
+      "english": "flower",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 60,
+      "simplified": "坏",
+      "traditional": "壞",
+      "pinyin": "huài",
+      "english": "bad; broken; spoiled",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 61,
+      "simplified": "回来",
+      "traditional": "回來",
+      "pinyin": "huílái",
+      "english": "to come back; to return",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 62,
+      "simplified": "回去",
+      "traditional": "回去",
+      "pinyin": "huíqù",
+      "english": "to go back; to return",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 63,
+      "simplified": "间",
+      "traditional": "間",
+      "pinyin": "jiān",
+      "english": "between; among; (measure word for rooms)",
+      "part_of_speech": "measure word"
+    },
+    {
+      "level": 2,
+      "index_in_level": 64,
+      "simplified": "教",
+      "traditional": "教",
+      "pinyin": "jiāo",
+      "english": "to teach",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 65,
+      "simplified": "教室",
+      "traditional": "教室",
+      "pinyin": "jiàoshì",
+      "english": "classroom",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 66,
+      "simplified": "机场",
+      "traditional": "機場",
+      "pinyin": "jīchǎng",
+      "english": "airport",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 67,
+      "simplified": "记得",
+      "traditional": "記得",
+      "pinyin": "jìde",
+      "english": "to remember",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 68,
+      "simplified": "介绍",
+      "traditional": "介紹",
+      "pinyin": "jièshào",
+      "english": "to introduce; introduction",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 69,
+      "simplified": "进",
+      "traditional": "進",
+      "pinyin": "jìn",
+      "english": "to enter; to advance",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 70,
+      "simplified": "近",
+      "traditional": "近",
+      "pinyin": "jìn",
+      "english": "near; close",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 71,
+      "simplified": "经常",
+      "traditional": "經常",
+      "pinyin": "jīngcháng",
+      "english": "often; frequently",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 72,
+      "simplified": "进来",
+      "traditional": "進來",
+      "pinyin": "jìnlái",
+      "english": "to come in",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 73,
+      "simplified": "进去",
+      "traditional": "進去",
+      "pinyin": "jìnqù",
+      "english": "to go in",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 74,
+      "simplified": "机票",
+      "traditional": "機票",
+      "pinyin": "jīpiào",
+      "english": "plane ticket",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 75,
+      "simplified": "就",
+      "traditional": "就",
+      "pinyin": "jiù",
+      "english": "then; at once; only",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 76,
+      "simplified": "酒店",
+      "traditional": "酒店",
+      "pinyin": "jiǔdiàn",
+      "english": "hotel",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 77,
+      "simplified": "咖啡",
+      "traditional": "咖啡",
+      "pinyin": "kāfēi",
+      "english": "coffee",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 78,
+      "simplified": "开始",
+      "traditional": "開始",
+      "pinyin": "kāishǐ",
+      "english": "to begin; to start; beginning",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 79,
+      "simplified": "开学",
+      "traditional": "開學",
+      "pinyin": "kāixué",
+      "english": "to start school; to begin a new term",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 80,
+      "simplified": "考",
+      "traditional": "考",
+      "pinyin": "kǎo",
+      "english": "to test; to take an exam",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 81,
+      "simplified": "考试",
+      "traditional": "考試",
+      "pinyin": "kǎoshì",
+      "english": "to take an exam; exam",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 82,
+      "simplified": "可能",
+      "traditional": "可能",
+      "pinyin": "kěnéng",
+      "english": "possible; maybe; possibility",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 83,
+      "simplified": "快",
+      "traditional": "快",
+      "pinyin": "kuài",
+      "english": "fast; quick; soon",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 84,
+      "simplified": "快乐",
+      "traditional": "快樂",
+      "pinyin": "kuàilè",
+      "english": "happy; joyful",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 85,
+      "simplified": "快要",
+      "traditional": "快要",
+      "pinyin": "kuàiyào",
+      "english": "about to; nearly",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 86,
+      "simplified": "裤子",
+      "traditional": "褲子",
+      "pinyin": "kùzi",
+      "english": "trousers; pants",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 87,
+      "simplified": "篮球",
+      "traditional": "籃球",
+      "pinyin": "lánqiú",
+      "english": "basketball",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 88,
+      "simplified": "累",
+      "traditional": "累",
+      "pinyin": "lèi",
+      "english": "tired; weary",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 89,
+      "simplified": "离",
+      "traditional": "離",
+      "pinyin": "lí",
+      "english": "to leave; away from; distant from",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 90,
+      "simplified": "里面",
+      "traditional": "裡面",
+      "pinyin": "lǐmiàn",
+      "english": "inside; interior",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 91,
+      "simplified": "楼",
+      "traditional": "樓",
+      "pinyin": "lóu",
+      "english": "building; floor; storey",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 92,
+      "simplified": "路",
+      "traditional": "路",
+      "pinyin": "lù",
+      "english": "road; route; journey",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 93,
+      "simplified": "绿茶",
+      "traditional": "綠茶",
+      "pinyin": "lǜchá",
+      "english": "green tea",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 94,
+      "simplified": "绿色",
+      "traditional": "綠色",
+      "pinyin": "lǜsè",
+      "english": "green; the color green",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 95,
+      "simplified": "路上",
+      "traditional": "路上",
+      "pinyin": "lùshang",
+      "english": "on the road; on the way",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 96,
+      "simplified": "旅游",
+      "traditional": "旅遊",
+      "pinyin": "lǚyóu",
+      "english": "to travel; tourism; trip",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 97,
+      "simplified": "慢",
+      "traditional": "慢",
+      "pinyin": "màn",
+      "english": "slow",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 98,
+      "simplified": "每",
+      "traditional": "每",
+      "pinyin": "měi",
+      "english": "each; every",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 99,
+      "simplified": "没意思",
+      "traditional": "沒意思",
+      "pinyin": "méi yìsi",
+      "english": "boring; of no interest",
+      "part_of_speech": "expression"
+    },
+    {
+      "level": 2,
+      "index_in_level": 100,
+      "simplified": "门",
+      "traditional": "門",
+      "pinyin": "mén",
+      "english": "door; gate",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 101,
+      "simplified": "门口",
+      "traditional": "門口",
+      "pinyin": "ménkǒu",
+      "english": "doorway; entrance",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 102,
+      "simplified": "门票",
+      "traditional": "門票",
+      "pinyin": "ménpiào",
+      "english": "entrance ticket; admission ticket",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 103,
+      "simplified": "面",
+      "traditional": "面",
+      "pinyin": "miàn",
+      "english": "face; side; surface; noodles; flour",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 104,
+      "simplified": "名",
+      "traditional": "名",
+      "pinyin": "míng",
+      "english": "name; famous; (measure word for people)",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 105,
+      "simplified": "拿",
+      "traditional": "拿",
+      "pinyin": "ná",
+      "english": "to hold; to take; to grasp",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 106,
+      "simplified": "奶茶",
+      "traditional": "奶茶",
+      "pinyin": "nǎichá",
+      "english": "milk tea",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 107,
+      "simplified": "奶奶",
+      "traditional": "奶奶",
+      "pinyin": "nǎinai",
+      "english": "grandma; paternal grandmother",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 108,
+      "simplified": "那么",
+      "traditional": "那麼",
+      "pinyin": "nàme",
+      "english": "like that; in that way; so",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 109,
+      "simplified": "男孩儿",
+      "traditional": "男孩兒",
+      "pinyin": "nánháir",
+      "english": "boy",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 110,
+      "simplified": "那样",
+      "traditional": "那樣",
+      "pinyin": "nàyàng",
+      "english": "that kind; that sort; like that",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 111,
+      "simplified": "鸟",
+      "traditional": "鳥",
+      "pinyin": "niǎo",
+      "english": "bird",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 112,
+      "simplified": "女孩儿",
+      "traditional": "女孩兒",
+      "pinyin": "nǚháir",
+      "english": "girl",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 113,
+      "simplified": "旁边",
+      "traditional": "旁邊",
+      "pinyin": "pángbiān",
+      "english": "side; beside",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 114,
+      "simplified": "跑",
+      "traditional": "跑",
+      "pinyin": "pǎo",
+      "english": "to run",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 115,
+      "simplified": "跑步",
+      "traditional": "跑步",
+      "pinyin": "pǎobù",
+      "english": "to run; to jog",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 116,
+      "simplified": "票",
+      "traditional": "票",
+      "pinyin": "piào",
+      "english": "ticket; ballot",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 117,
+      "simplified": "前面",
+      "traditional": "前面",
+      "pinyin": "qiánmiàn",
+      "english": "in front; ahead; the front",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 118,
+      "simplified": "起来",
+      "traditional": "起來",
+      "pinyin": "qǐlái",
+      "english": "to get up; to stand up; (verb complement) indicating start or upward motion",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 119,
+      "simplified": "晴",
+      "traditional": "晴",
+      "pinyin": "qíng",
+      "english": "clear; fine (weather)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 120,
+      "simplified": "球",
+      "traditional": "球",
+      "pinyin": "qiú",
+      "english": "ball; sphere",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 121,
+      "simplified": "妻子",
+      "traditional": "妻子",
+      "pinyin": "qīzi",
+      "english": "wife",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 122,
+      "simplified": "让",
+      "traditional": "讓",
+      "pinyin": "ràng",
+      "english": "to let; to allow; to yield",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 123,
+      "simplified": "肉",
+      "traditional": "肉",
+      "pinyin": "ròu",
+      "english": "meat; flesh",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 124,
+      "simplified": "商场",
+      "traditional": "商場",
+      "pinyin": "shāngchǎng",
+      "english": "shopping mall; department store",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 125,
+      "simplified": "上来",
+      "traditional": "上來",
+      "pinyin": "shànglái",
+      "english": "to come up; to approach",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 126,
+      "simplified": "上面",
+      "traditional": "上面",
+      "pinyin": "shàngmiàn",
+      "english": "above; on top of; the top",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 127,
+      "simplified": "上去",
+      "traditional": "上去",
+      "pinyin": "shàngqù",
+      "english": "to go up",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 128,
+      "simplified": "上网",
+      "traditional": "上網",
+      "pinyin": "shàngwǎng",
+      "english": "to go online; to use the internet",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 129,
+      "simplified": "生日",
+      "traditional": "生日",
+      "pinyin": "shēngrì",
+      "english": "birthday",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 130,
+      "simplified": "身体",
+      "traditional": "身體",
+      "pinyin": "shēntǐ",
+      "english": "body; health",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 131,
+      "simplified": "时",
+      "traditional": "時",
+      "pinyin": "shí",
+      "english": "time; hour; when",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 132,
+      "simplified": "事情",
+      "traditional": "事情",
+      "pinyin": "shìqing",
+      "english": "matter; affair; thing",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 133,
+      "simplified": "手",
+      "traditional": "手",
+      "pinyin": "shǒu",
+      "english": "hand",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 134,
+      "simplified": "手表",
+      "traditional": "手錶",
+      "pinyin": "shǒubiǎo",
+      "english": "wristwatch",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 135,
+      "simplified": "书包",
+      "traditional": "書包",
+      "pinyin": "shūbāo",
+      "english": "schoolbag; backpack",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 136,
+      "simplified": "舒服",
+      "traditional": "舒服",
+      "pinyin": "shūfu",
+      "english": "comfortable; feeling well",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 137,
+      "simplified": "送",
+      "traditional": "送",
+      "pinyin": "sòng",
+      "english": "to give (as gift); to deliver; to see off",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 138,
+      "simplified": "虽然",
+      "traditional": "雖然",
+      "pinyin": "suīrán",
+      "english": "although; even though",
+      "part_of_speech": "conjunction"
+    },
+    {
+      "level": 2,
+      "index_in_level": 139,
+      "simplified": "所以",
+      "traditional": "所以",
+      "pinyin": "suǒyǐ",
+      "english": "therefore; so",
+      "part_of_speech": "conjunction"
+    },
+    {
+      "level": 2,
+      "index_in_level": 140,
+      "simplified": "疼",
+      "traditional": "疼",
+      "pinyin": "téng",
+      "english": "sore; to hurt; to love dearly",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 141,
+      "simplified": "题",
+      "traditional": "題",
+      "pinyin": "tí",
+      "english": "topic; question; problem",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 142,
+      "simplified": "踢",
+      "traditional": "踢",
+      "pinyin": "tī",
+      "english": "to kick",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 143,
+      "simplified": "条",
+      "traditional": "條",
+      "pinyin": "tiáo",
+      "english": "measure word for long thin things; item; article",
+      "part_of_speech": "measure word"
+    },
+    {
+      "level": 2,
+      "index_in_level": 144,
+      "simplified": "跳舞",
+      "traditional": "跳舞",
+      "pinyin": "tiàowǔ",
+      "english": "to dance",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 145,
+      "simplified": "头",
+      "traditional": "頭",
+      "pinyin": "tóu",
+      "english": "head; top; end",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 146,
+      "simplified": "外国",
+      "traditional": "外國",
+      "pinyin": "wàiguó",
+      "english": "foreign country",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 147,
+      "simplified": "外面",
+      "traditional": "外面",
+      "pinyin": "wàimiàn",
+      "english": "outside; exterior",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 148,
+      "simplified": "完",
+      "traditional": "完",
+      "pinyin": "wán",
+      "english": "to finish; to be over; complete",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 149,
+      "simplified": "万",
+      "traditional": "萬",
+      "pinyin": "wàn",
+      "english": "ten thousand",
+      "part_of_speech": "numeral"
+    },
+    {
+      "level": 2,
+      "index_in_level": 150,
+      "simplified": "忘",
+      "traditional": "忘",
+      "pinyin": "wàng",
+      "english": "to forget",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 151,
+      "simplified": "往",
+      "traditional": "往",
+      "pinyin": "wǎng",
+      "english": "towards; to go to; past",
+      "part_of_speech": "preposition"
+    },
+    {
+      "level": 2,
+      "index_in_level": 152,
+      "simplified": "网上",
+      "traditional": "網上",
+      "pinyin": "wǎngshang",
+      "english": "online; on the internet",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 153,
+      "simplified": "位",
+      "traditional": "位",
+      "pinyin": "wèi",
+      "english": "(polite measure word for people)",
+      "part_of_speech": "measure word"
+    },
+    {
+      "level": 2,
+      "index_in_level": 154,
+      "simplified": "为什么",
+      "traditional": "為什麼",
+      "pinyin": "wèi shénme",
+      "english": "why",
+      "part_of_speech": "expression"
+    },
+    {
+      "level": 2,
+      "index_in_level": 155,
+      "simplified": "洗",
+      "traditional": "洗",
+      "pinyin": "xǐ",
+      "english": "to wash",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 156,
+      "simplified": "下来",
+      "traditional": "下來",
+      "pinyin": "xiàlái",
+      "english": "to come down; (verb complement) indicating downward motion or completion",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 157,
+      "simplified": "下面",
+      "traditional": "下面",
+      "pinyin": "xiàmiàn",
+      "english": "below; under; the following",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 158,
+      "simplified": "笑",
+      "traditional": "笑",
+      "pinyin": "xiào",
+      "english": "to laugh; to smile",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 159,
+      "simplified": "小孩儿",
+      "traditional": "小孩兒",
+      "pinyin": "xiǎoháir",
+      "english": "child; kid",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 160,
+      "simplified": "小时候",
+      "traditional": "小時候",
+      "pinyin": "xiǎoshíhou",
+      "english": "in one's childhood",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 161,
+      "simplified": "下去",
+      "traditional": "下去",
+      "pinyin": "xiàqù",
+      "english": "to go down; to continue",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 162,
+      "simplified": "姓",
+      "traditional": "姓",
+      "pinyin": "xìng",
+      "english": "family name; surname; to be surnamed",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 163,
+      "simplified": "姓名",
+      "traditional": "姓名",
+      "pinyin": "xìngmíng",
+      "english": "full name; surname and given name",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 164,
+      "simplified": "洗手间",
+      "traditional": "洗手間",
+      "pinyin": "xǐshǒujiān",
+      "english": "toilet; restroom; washroom",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 165,
+      "simplified": "希望",
+      "traditional": "希望",
+      "pinyin": "xīwàng",
+      "english": "to hope; hope; wish",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 166,
+      "simplified": "眼睛",
+      "traditional": "眼睛",
+      "pinyin": "yǎnjing",
+      "english": "eye",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 167,
+      "simplified": "颜色",
+      "traditional": "顏色",
+      "pinyin": "yánsè",
+      "english": "color",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 168,
+      "simplified": "药",
+      "traditional": "藥",
+      "pinyin": "yào",
+      "english": "medicine",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 169,
+      "simplified": "药店",
+      "traditional": "藥店",
+      "pinyin": "yàodiàn",
+      "english": "pharmacy",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 170,
+      "simplified": "爷爷",
+      "traditional": "爺爺",
+      "pinyin": "yéye",
+      "english": "grandpa; paternal grandfather",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 171,
+      "simplified": "一会儿",
+      "traditional": "一會兒",
+      "pinyin": "yíhuìr",
+      "english": "a moment; a while; in a moment",
+      "part_of_speech": "expression"
+    },
+    {
+      "level": 2,
+      "index_in_level": 172,
+      "simplified": "已经",
+      "traditional": "已經",
+      "pinyin": "yǐjīng",
+      "english": "already",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 173,
+      "simplified": "阴",
+      "traditional": "陰",
+      "pinyin": "yīn",
+      "english": "overcast; cloudy; shady",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 174,
+      "simplified": "因为",
+      "traditional": "因為",
+      "pinyin": "yīnwèi",
+      "english": "because; since",
+      "part_of_speech": "conjunction"
+    },
+    {
+      "level": 2,
+      "index_in_level": 175,
+      "simplified": "一起",
+      "traditional": "一起",
+      "pinyin": "yìqǐ",
+      "english": "together; in the same place",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 176,
+      "simplified": "意思",
+      "traditional": "意思",
+      "pinyin": "yìsi",
+      "english": "meaning; idea; opinion",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 177,
+      "simplified": "游",
+      "traditional": "游",
+      "pinyin": "yóu",
+      "english": "to swim",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 178,
+      "simplified": "右",
+      "traditional": "右",
+      "pinyin": "yòu",
+      "english": "right; right-hand side",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 179,
+      "simplified": "有意思",
+      "traditional": "有意思",
+      "pinyin": "yǒu yìsi",
+      "english": "interesting; enjoyable; fun",
+      "part_of_speech": "expression"
+    },
+    {
+      "level": 2,
+      "index_in_level": 180,
+      "simplified": "右边",
+      "traditional": "右邊",
+      "pinyin": "yòubian",
+      "english": "right side; to the right",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 181,
+      "simplified": "有时",
+      "traditional": "有時",
+      "pinyin": "yǒushí",
+      "english": "sometimes; at times",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 182,
+      "simplified": "游泳",
+      "traditional": "游泳",
+      "pinyin": "yóuyǒng",
+      "english": "to swim; swimming",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 183,
+      "simplified": "鱼",
+      "traditional": "魚",
+      "pinyin": "yú",
+      "english": "fish",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 184,
+      "simplified": "远",
+      "traditional": "遠",
+      "pinyin": "yuǎn",
+      "english": "far; distant",
+      "part_of_speech": "adjective"
+    },
+    {
+      "level": 2,
+      "index_in_level": 185,
+      "simplified": "运动",
+      "traditional": "運動",
+      "pinyin": "yùndòng",
+      "english": "sports; exercise; to exercise",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 186,
+      "simplified": "站",
+      "traditional": "站",
+      "pinyin": "zhàn",
+      "english": "station; stop",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 187,
+      "simplified": "丈夫",
+      "traditional": "丈夫",
+      "pinyin": "zhàngfu",
+      "english": "husband",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 188,
+      "simplified": "着",
+      "traditional": "著",
+      "pinyin": "zhe",
+      "english": "aspect particle indicating a continuing action or state",
+      "part_of_speech": "particle"
+    },
+    {
+      "level": 2,
+      "index_in_level": 189,
+      "simplified": "这么",
+      "traditional": "這麼",
+      "pinyin": "zhème",
+      "english": "so; this way; like this",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 190,
+      "simplified": "正",
+      "traditional": "正",
+      "pinyin": "zhèng",
+      "english": "straight; upright; just (at a moment)",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 191,
+      "simplified": "这样",
+      "traditional": "這樣",
+      "pinyin": "zhèyàng",
+      "english": "this way; such; like this",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 192,
+      "simplified": "周",
+      "traditional": "週",
+      "pinyin": "zhōu",
+      "english": "week; circle; circumference",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 193,
+      "simplified": "准备",
+      "traditional": "準備",
+      "pinyin": "zhǔnbèi",
+      "english": "to prepare; preparation; to intend",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 194,
+      "simplified": "自己",
+      "traditional": "自己",
+      "pinyin": "zìjǐ",
+      "english": "oneself; one's own",
+      "part_of_speech": "pronoun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 195,
+      "simplified": "走",
+      "traditional": "走",
+      "pinyin": "zǒu",
+      "english": "to walk; to go; to leave",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 196,
+      "simplified": "走路",
+      "traditional": "走路",
+      "pinyin": "zǒulù",
+      "english": "to walk; to go on foot",
+      "part_of_speech": "verb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 197,
+      "simplified": "最",
+      "traditional": "最",
+      "pinyin": "zuì",
+      "english": "most; -est; to the highest degree",
+      "part_of_speech": "adverb"
+    },
+    {
+      "level": 2,
+      "index_in_level": 198,
+      "simplified": "左",
+      "traditional": "左",
+      "pinyin": "zuǒ",
+      "english": "left; left-hand side",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 199,
+      "simplified": "左边",
+      "traditional": "左邊",
+      "pinyin": "zuǒbian",
+      "english": "left side; to the left",
+      "part_of_speech": "noun"
+    },
+    {
+      "level": 2,
+      "index_in_level": 200,
+      "simplified": "足球",
+      "traditional": "足球",
+      "pinyin": "zúqiú",
+      "english": "soccer; football",
+      "part_of_speech": "noun"
+    }
+  ]
+}

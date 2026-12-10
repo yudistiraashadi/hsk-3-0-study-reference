@@ -1,0 +1,1812 @@
+{
+  "standard": "HSK 3.0 (Elementary Stage: Levels 1-3)",
+  "total_patterns": 90,
+  "counts_by_level": {
+    "1": 32,
+    "2": 27,
+    "3": 31
+  },
+  "source": "https://xuechinese.yudis.dev/hsk/grammar/",
+  "patterns": [
+    {
+      "level": 1,
+      "index_in_level": 1,
+      "name": "是 (shì) - To Be",
+      "formula": "Subject + 是 + Noun",
+      "explanation": "The verb 是 (shì) is used to equate the subject with a noun, similar to 'is/am/are' in English. Unlike adjective predicates, 是 is required when the predicate is a noun.",
+      "common_mistakes": "Learners often incorrectly use 是 with adjectives. In Chinese, adjectives can act as predicates without 是 (e.g., 她很漂亮, not 她是很漂亮).",
+      "examples": [
+        {
+          "zh": "我是学生。",
+          "py": "Wǒ shì xuésheng.",
+          "en": "I am a student."
+        },
+        {
+          "zh": "他是老师。",
+          "py": "Tā shì lǎoshī.",
+          "en": "He is a teacher."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 2,
+      "name": "不 (bù) - Negation",
+      "formula": "Subject + 不 + Verb/Adjective",
+      "explanation": "不 (bù) is the standard negation adverb used before most verbs and adjectives to form negative statements. It changes to bú (second tone) before fourth-tone syllables.",
+      "common_mistakes": "Learners confuse 不 with 没. Use 不 for habitual actions and adjectives; use 没 for completed actions and 有.",
+      "examples": [
+        {
+          "zh": "我不喜欢茶。",
+          "py": "Wǒ bù xǐhuan chá.",
+          "en": "I do not like tea."
+        },
+        {
+          "zh": "他不是中国人。",
+          "py": "Tā bú shì Zhōngguó rén.",
+          "en": "He is not Chinese."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 3,
+      "name": "没有 (méiyǒu) - Negation of 有",
+      "formula": "Subject + 没有 + Object",
+      "explanation": "没有 (méiyǒu) is used to negate 有 (to have/there is). It can also negate past actions when shortened to 没. Never use 不 with 有.",
+      "common_mistakes": "Never say 不有 - always use 没有 to negate possession or existence.",
+      "examples": [
+        {
+          "zh": "我没有钱。",
+          "py": "Wǒ méiyǒu qián.",
+          "en": "I don't have money."
+        },
+        {
+          "zh": "他没有车。",
+          "py": "Tā méiyǒu chē.",
+          "en": "He doesn't have a car."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 4,
+      "name": "的 (de) - Possession Particle",
+      "formula": "Possessor + 的 + Noun",
+      "explanation": "的 (de) indicates possession, similar to 's in English. It connects a modifier to a noun. With close relationships (family, personal pronouns + close nouns), 的 can be omitted.",
+      "common_mistakes": "Overusing 的 with close relationships. 我妈妈 is more natural than 我的妈妈.",
+      "examples": [
+        {
+          "zh": "这是我的书。",
+          "py": "Zhè shì wǒ de shū.",
+          "en": "This is my book."
+        },
+        {
+          "zh": "他的名字叫小明。",
+          "py": "Tā de míngzi jiào Xiǎomíng.",
+          "en": "His name is Xiaoming."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 5,
+      "name": "很 (hěn) + Adjective",
+      "formula": "Subject + 很 + Adjective",
+      "explanation": "很 (hěn) is placed before adjectives in simple statements. In this pattern, 很 often loses its 'very' meaning and simply connects subject to adjective. Without 很, context, contrast or another suitable predicate structure may be needed.",
+      "common_mistakes": "Saying 我是高 instead of 我很高. A neutral adjective predicate often uses 很; it does not normally use 是.",
+      "examples": [
+        {
+          "zh": "我很好。",
+          "py": "Wǒ hěn hǎo.",
+          "en": "I'm fine."
+        },
+        {
+          "zh": "今天很冷。",
+          "py": "Jīntiān hěn lěng.",
+          "en": "Today is cold."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 6,
+      "name": "吗 (ma) - Yes/No Question",
+      "formula": "Statement + 吗?",
+      "explanation": "Adding 吗 (ma) to the end of a statement turns it into a yes/no question. The word order stays the same as the statement.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你好吗？",
+          "py": "Nǐ hǎo ma?",
+          "en": "How are you?"
+        },
+        {
+          "zh": "你是学生吗？",
+          "py": "Nǐ shì xuésheng ma?",
+          "en": "Are you a student?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 7,
+      "name": "在 (zài) - Location",
+      "formula": "Subject + 在 + Place",
+      "explanation": "在 (zài) indicates location, meaning 'at/in/on'. It can be used as a main verb ('to be at') or as a preposition before the verb.",
+      "common_mistakes": "Confusing 在 with 有. 在 indicates WHERE something is; 有 indicates WHAT exists somewhere.",
+      "examples": [
+        {
+          "zh": "我在家。",
+          "py": "Wǒ zài jiā.",
+          "en": "I'm at home."
+        },
+        {
+          "zh": "他在学校。",
+          "py": "Tā zài xuéxiào.",
+          "en": "He's at school."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 8,
+      "name": "想 (xiǎng) - Want To",
+      "formula": "Subject + 想 + Verb",
+      "explanation": "想 (xiǎng) expresses desire or intention, meaning 'want to' or 'would like to'. It's placed directly before the main verb.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我想喝水。",
+          "py": "Wǒ xiǎng hē shuǐ.",
+          "en": "I want to drink water."
+        },
+        {
+          "zh": "你想去哪儿？",
+          "py": "Nǐ xiǎng qù nǎr?",
+          "en": "Where do you want to go?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 9,
+      "name": "会 (huì) - Can/Will",
+      "formula": "Subject + 会 + Verb",
+      "explanation": "会 (huì) indicates learned ability ('can do something through learning') or future possibility ('will'). It differs from 能 which indicates physical ability or permission.",
+      "common_mistakes": "Using 会 for permission. For permission, use 可以 or 能.",
+      "examples": [
+        {
+          "zh": "我会说汉语。",
+          "py": "Wǒ huì shuō Hànyǔ.",
+          "en": "I can speak Chinese."
+        },
+        {
+          "zh": "他会开车。",
+          "py": "Tā huì kāi chē.",
+          "en": "He can drive."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 10,
+      "name": "了 (le) - Completed Action",
+      "formula": "Subject + Verb + 了 + Object",
+      "explanation": "了 (le) after a verb indicates that an action has been completed. It's one of the most important aspect markers in Chinese, showing completed action rather than tense.",
+      "common_mistakes": "Thinking 了 always means past tense. 了 marks completion, which can occur in future contexts too.",
+      "examples": [
+        {
+          "zh": "我吃了早饭。",
+          "py": "Wǒ chī le zǎofàn.",
+          "en": "I ate breakfast."
+        },
+        {
+          "zh": "他买了一本书。",
+          "py": "Tā mǎi le yī běn shū.",
+          "en": "He bought a book."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 11,
+      "name": "Verb + 什么 (shénme)",
+      "formula": "Subject + Verb + 什么?",
+      "explanation": "什么 (shénme) means 'what' and is placed after the verb to ask what the object is. Chinese question words stay in the position of the answer.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你吃什么？",
+          "py": "Nǐ chī shénme?",
+          "en": "What do you eat?"
+        },
+        {
+          "zh": "这是什么？",
+          "py": "Zhè shì shénme?",
+          "en": "What is this?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 12,
+      "name": "几 (jǐ) - How Many (Small Numbers)",
+      "formula": "几 + Measure Word + Noun?",
+      "explanation": "几 (jǐ) is used to ask 'how many' when expecting a small number (typically under 10). It requires a measure word between it and the noun.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你有几本书？",
+          "py": "Nǐ yǒu jǐ běn shū?",
+          "en": "How many books do you have?"
+        },
+        {
+          "zh": "现在几点？",
+          "py": "Xiànzài jǐ diǎn?",
+          "en": "What time is it now?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 13,
+      "name": "也 (yě) - Also/Too",
+      "formula": "Subject + 也 + Verb/Adjective",
+      "explanation": "也 (yě) means 'also' or 'too' and is placed before the verb or adjective it modifies. It indicates that the same action or state applies to another subject.",
+      "common_mistakes": "Placing 也 at the end of the sentence like English 'too'. 也 must come before the verb.",
+      "examples": [
+        {
+          "zh": "我也喜欢。",
+          "py": "Wǒ yě xǐhuan.",
+          "en": "I also like it."
+        },
+        {
+          "zh": "他也是学生。",
+          "py": "Tā yě shì xuésheng.",
+          "en": "He is also a student."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 14,
+      "name": "都 (dōu) - All/Both",
+      "formula": "Subject (plural) + 都 + Verb",
+      "explanation": "都 (dōu) means 'all' or 'both' and is placed before the verb. What comes before 都 must refer to more than one thing — a plural subject (我们, 他们, 这些书), a 每 + noun phrase (每天), or a question word used to mean 'everything/anything' (什么, 谁). 都 emphasizes that something applies to everyone/everything mentioned.",
+      "common_mistakes": "Placing 都 after the verb, or using it when nothing before it refers to multiple things. 都 must follow the plural or 'every/any' expression it refers to.",
+      "examples": [
+        {
+          "zh": "我们都是学生。",
+          "py": "Wǒmen dōu shì xuésheng.",
+          "en": "We are all students."
+        },
+        {
+          "zh": "他们都会说汉语。",
+          "py": "Tāmen dōu huì shuō Hànyǔ.",
+          "en": "They can all speak Chinese."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 15,
+      "name": "请 (qǐng) - Please",
+      "formula": "请 + Verb",
+      "explanation": "请 (qǐng) is a polite word meaning 'please' used to make requests or invitations. It's placed at the beginning of the request.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "请坐。",
+          "py": "Qǐng zuò.",
+          "en": "Please sit."
+        },
+        {
+          "zh": "请来。",
+          "py": "Qǐng lái.",
+          "en": "Please come."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 16,
+      "name": "正在 (zhèngzài) - Action in Progress",
+      "formula": "Subject + 正在 + Verb + (呢)",
+      "explanation": "正在 (zhèngzài) indicates an action currently in progress, similar to English '-ing'. 呢 can be added at the end for emphasis. 在 alone can also express this meaning.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我正在吃饭。",
+          "py": "Wǒ zhèngzài chīfàn.",
+          "en": "I'm eating."
+        },
+        {
+          "zh": "他正在看书呢。",
+          "py": "Tā zhèngzài kàn shū ne.",
+          "en": "He's reading a book."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 17,
+      "name": "要 (yào) - Want/Will/Must",
+      "formula": "Subject + 要 + Verb",
+      "explanation": "要 (yào) has multiple meanings: 'want to', 'will/going to', or 'must/need to'. Context determines the meaning. It's stronger than 想 for expressing desire.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我要去北京。",
+          "py": "Wǒ yào qù Běijīng.",
+          "en": "I want to go to Beijing."
+        },
+        {
+          "zh": "明天要下雨。",
+          "py": "Míngtiān yào xià yǔ.",
+          "en": "It's going to rain tomorrow."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 18,
+      "name": "可以 (kěyǐ) - Can/May (Permission)",
+      "formula": "Subject + 可以 + Verb",
+      "explanation": "可以 (kěyǐ) expresses permission ('may') or possibility ('can'). Use it to ask or give permission, or to indicate that something is possible.",
+      "common_mistakes": "Confusing with 会. Use 会 for learned ability, 可以 for permission/possibility.",
+      "examples": [
+        {
+          "zh": "我可以坐这儿吗？",
+          "py": "Wǒ kěyǐ zuò zhèr ma?",
+          "en": "May I sit here?"
+        },
+        {
+          "zh": "你可以看我的书。",
+          "py": "Nǐ kěyǐ kàn wǒ de shū.",
+          "en": "You may read my book."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 19,
+      "name": "有 - Possession and Existence",
+      "formula": "Subject + 有 + Object / Place + 有 + Noun",
+      "explanation": "Use 有 for possession and for something existing at a location. Negate it with 没有.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我有两本书。",
+          "py": "Wǒ yǒu liǎng běn shū.",
+          "en": "I have two books."
+        },
+        {
+          "zh": "桌子上有一个杯子。",
+          "py": "Zhuōzi shàng yǒu yí ge bēizi.",
+          "en": "There is a cup on the table."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 20,
+      "name": "能 - Ability and Circumstances",
+      "formula": "Subject + 能 + Verb",
+      "explanation": "能 expresses capacity or what circumstances permit; 会 expresses a learned skill. 可以 is commonly used to request permission.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我今天能去。",
+          "py": "Wǒ jīntiān néng qù.",
+          "en": "I can go today."
+        },
+        {
+          "zh": "他不能吃这个。",
+          "py": "Tā bù néng chī zhège.",
+          "en": "He cannot eat this."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 21,
+      "name": "正反问句 - A-not-A Questions",
+      "formula": "Verb + 不 + Verb / 有没有",
+      "explanation": "Repeat a verb or adjective around 不 to ask a yes/no question. Use 有没有 with 有. Do not add 吗 to this question form.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你去不去？",
+          "py": "Nǐ qù bu qù?",
+          "en": "Are you going?"
+        },
+        {
+          "zh": "你有没有时间？",
+          "py": "Nǐ yǒu méiyǒu shíjiān?",
+          "en": "Do you have time?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 22,
+      "name": "疑问代词 - Question Words",
+      "formula": "Question word in the position of the answer",
+      "explanation": "谁 asks who, 哪 asks which, 哪里/哪儿 asks where, 怎么 asks how, and 多少 asks how much or how many. Keep the ordinary statement word order.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "谁是你的老师？",
+          "py": "Shéi shì nǐ de lǎoshī?",
+          "en": "Who is your teacher?"
+        },
+        {
+          "zh": "这个多少钱？",
+          "py": "Zhège duōshao qián?",
+          "en": "How much is this?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 23,
+      "name": "数量短语 - Numbers and Measure Words",
+      "formula": "Number / 这 / 那 + Measure word + Noun",
+      "explanation": "Use a suitable measure word with a number and count noun. 两 normally precedes measure words; 二 is used in counting and most digits. 第 marks ordinal numbers.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我要两杯水。",
+          "py": "Wǒ yào liǎng bēi shuǐ.",
+          "en": "I want two cups of water."
+        },
+        {
+          "zh": "这是第三本书。",
+          "py": "Zhè shì dì sān běn shū.",
+          "en": "This is the third book."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 24,
+      "name": "时间 - Dates and Time",
+      "formula": "Subject + Time + Verb / Time + Subject + Verb",
+      "explanation": "Time expressions usually precede the verb. Dates run from larger units to smaller ones: year, month, day. A nominal predicate can state a date or age without 是.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我们今天下午上课。",
+          "py": "Wǒmen jīntiān xiàwǔ shàngkè.",
+          "en": "We have class this afternoon."
+        },
+        {
+          "zh": "今天九月八号。",
+          "py": "Jīntiān jiǔ yuè bā hào.",
+          "en": "Today is September eighth."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 25,
+      "name": "了 - Change of State",
+      "formula": "New situation + 了",
+      "explanation": "Sentence-final 了 signals a change or a currently relevant new situation. It does not simply mark past tense.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "现在下雨了。",
+          "py": "Xiànzài xià yǔ le.",
+          "en": "It has started raining now."
+        },
+        {
+          "zh": "他不在这儿了。",
+          "py": "Tā bú zài zhèr le.",
+          "en": "He is no longer here."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 26,
+      "name": "吧和呢 - Suggestions and Follow-up Questions",
+      "formula": "Suggestion + 吧 / Topic + 呢",
+      "explanation": "吧 can soften a suggestion or seek confirmation. 呢 can ask a follow-up question about an already understood topic; it also occurs with ongoing actions.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我们回家吧。",
+          "py": "Wǒmen huí jiā ba.",
+          "en": "Let’s go home."
+        },
+        {
+          "zh": "我很好，你呢？",
+          "py": "Wǒ hěn hǎo, nǐ ne?",
+          "en": "I am well. How about you?"
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 27,
+      "name": "不要 - Negative Requests",
+      "formula": "不要 + Verb",
+      "explanation": "Use 不要 to ask someone not to do something. 不要 can also mean not wanting an object; context distinguishes the two.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "不要说话。",
+          "py": "Bú yào shuōhuà.",
+          "en": "Please do not talk."
+        },
+        {
+          "zh": "不要在这儿吃饭。",
+          "py": "Bú yào zài zhèr chīfàn.",
+          "en": "Please do not eat here."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 28,
+      "name": "连动句 - Purpose and Means",
+      "formula": "Subject + Verb phrase + Verb phrase",
+      "explanation": "Two verb phrases can share a subject. The first can express the means of the second action, or the second can express the purpose of the first.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我去学校学习。",
+          "py": "Wǒ qù xuéxiào xuéxí.",
+          "en": "I go to school to study."
+        },
+        {
+          "zh": "他坐车去医院。",
+          "py": "Tā zuò chē qù yīyuàn.",
+          "en": "He goes to the hospital by car."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 29,
+      "name": "双宾语 - Two Objects",
+      "formula": "Subject + 给 + Person + Thing",
+      "explanation": "Some verbs can take a recipient followed by a thing. Give the person before the thing after 给.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我给你一本书。",
+          "py": "Wǒ gěi nǐ yì běn shū.",
+          "en": "I give you a book."
+        },
+        {
+          "zh": "老师给我们两本书。",
+          "py": "Lǎoshī gěi wǒmen liǎng běn shū.",
+          "en": "The teacher gives us two books."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 30,
+      "name": "程度副词 - Degree Adverbs",
+      "formula": "太 + Adjective + 了 / 有点儿 + Adjective",
+      "explanation": "太…了 expresses a strong degree or excess, depending on context. 有点儿 usually introduces a slightly undesirable quality. 非常 and 真 can intensify adjectives.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "这个太大了。",
+          "py": "Zhège tài dà le.",
+          "en": "This is too big."
+        },
+        {
+          "zh": "今天有点儿冷。",
+          "py": "Jīntiān yǒudiǎnr lěng.",
+          "en": "It is a little cold today."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 31,
+      "name": "离合词 - Separable Verb Object Words",
+      "formula": "Verb + Other material + Object",
+      "explanation": "Words such as 睡觉 and 上课 contain a verb and an object. Other material may occur between the parts; do not mechanically treat them like ordinary transitive verbs.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他正在睡觉。",
+          "py": "Tā zhèngzài shuìjiào.",
+          "en": "He is sleeping."
+        },
+        {
+          "zh": "我今天不上课。",
+          "py": "Wǒ jīntiān bù shàngkè.",
+          "en": "I do not have class today."
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "index_in_level": 32,
+      "name": "方位和定语 - Location and Noun Modifiers",
+      "formula": "Modifier + 的 + Noun / Noun + 上/下/里/外/前/后",
+      "explanation": "Place location words after the noun they locate. Put descriptions and quantities before the noun. 的 often links a descriptive modifier to a noun.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "桌子上的书是我的。",
+          "py": "Zhuōzi shàng de shū shì wǒ de.",
+          "en": "The book on the table is mine."
+        },
+        {
+          "zh": "这两个学生都是我的朋友。",
+          "py": "Zhè liǎng ge xuésheng dōu shì wǒ de péngyou.",
+          "en": "These two students are both my friends."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 1,
+      "name": "过 (guo) - Experience Marker",
+      "formula": "Subject + Verb + 过 + Object",
+      "explanation": "过 (guò) after a verb indicates that an action has been experienced at some point in the past. It emphasizes having done something before, not when it happened.",
+      "common_mistakes": "Confusing 过 with 了. 了 marks completion; 过 marks life experience.",
+      "examples": [
+        {
+          "zh": "我去过中国。",
+          "py": "Wǒ qù guò Zhōngguó.",
+          "en": "I've been to China."
+        },
+        {
+          "zh": "你吃过中国菜吗？",
+          "py": "Nǐ chī guo Zhōngguó cài ma?",
+          "en": "Have you eaten Chinese food?"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 2,
+      "name": "比 (bǐ) - Comparison",
+      "formula": "A + 比 + B + Adjective",
+      "explanation": "比 (bǐ) is used to make comparisons between two things. A is the subject being compared, B is what it's compared to, and the adjective describes how A compares to B.",
+      "common_mistakes": "Adding 很 before the adjective. Don't use 很 in 比 comparisons unless adding a specific degree.",
+      "examples": [
+        {
+          "zh": "他比我高。",
+          "py": "Tā bǐ wǒ gāo.",
+          "en": "He is taller than me."
+        },
+        {
+          "zh": "今天比昨天冷。",
+          "py": "Jīntiān bǐ zuótiān lěng.",
+          "en": "Today is colder than yesterday."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 3,
+      "name": "因为...所以 - Because...Therefore",
+      "formula": "因为 + Reason, 所以 + Result",
+      "explanation": "因为 (yīnwèi) means 'because' and 所以 (suǒyǐ) means 'so/therefore'. They often appear together but either can be used alone. 因为 introduces the reason, 所以 introduces the result.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "因为下雨，所以我没去。",
+          "py": "Yīnwèi xià yǔ, suǒyǐ wǒ méi qù.",
+          "en": "Because it rained, I didn't go."
+        },
+        {
+          "zh": "因为他病了，所以没来上课。",
+          "py": "Yīnwèi tā bìng le, suǒyǐ méi lái shàngkè.",
+          "en": "Because he was sick, he didn't come to class."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 4,
+      "name": "虽然...但是 - Although...But",
+      "formula": "虽然 + Concession, 但是 + Contrast",
+      "explanation": "虽然 (suīrán) means 'although' and 但是 (dànshì) means 'but'. Unlike English, Chinese uses both together in a sentence (Although A, but B).",
+      "common_mistakes": "Omitting 但是 like in English. In Chinese, both conjunctions are typically used together.",
+      "examples": [
+        {
+          "zh": "虽然很累，但是很高兴。",
+          "py": "Suīrán hěn lèi, dànshì hěn gāoxìng.",
+          "en": "Although tired, I am happy."
+        },
+        {
+          "zh": "虽然他很忙，但是还是来了。",
+          "py": "Suīrán tā hěn máng, dànshì háishi lái le.",
+          "en": "Although he was busy, he still came."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 5,
+      "name": "着 (zhe) - Continuous State",
+      "formula": "Verb + 着",
+      "explanation": "着 (zhe) after a verb indicates a continuous state or ongoing action. It often describes the manner or background of another action, or indicates that something remains in a certain state.",
+      "common_mistakes": "Confusing 着 with 正在. 着 describes a state; 正在 describes an action in progress.",
+      "examples": [
+        {
+          "zh": "门开着。",
+          "py": "Mén kāi zhe.",
+          "en": "The door is open."
+        },
+        {
+          "zh": "他站着说话。",
+          "py": "Tā zhàn zhe shuōhuà.",
+          "en": "He speaks while standing."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 6,
+      "name": "得 (de) - Complement Marker",
+      "formula": "Verb + 得 + Complement",
+      "explanation": "得 (de) links a verb to its complement, describing how an action is performed or to what degree. The complement can be an adjective, adverb, or phrase describing the result or manner.",
+      "common_mistakes": "Confusing with 的 (possession) and 地 (adverbial marker). 得 always follows a verb.",
+      "examples": [
+        {
+          "zh": "他跑得很快。",
+          "py": "Tā pǎo de hěn kuài.",
+          "en": "He runs very fast."
+        },
+        {
+          "zh": "她说得很好。",
+          "py": "Tā shuō de hěn hǎo.",
+          "en": "She speaks very well."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 7,
+      "name": "给 (gěi) - For/To",
+      "formula": "Subject + 给 + Recipient + Verb + Object",
+      "explanation": "给 (gěi) can function as a verb meaning 'to give' or as a preposition meaning 'to/for'. As a preposition, it introduces the recipient of an action.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "请给我一杯水。",
+          "py": "Qǐng gěi wǒ yī bēi shuǐ.",
+          "en": "Please give me a glass of water."
+        },
+        {
+          "zh": "我给你打电话。",
+          "py": "Wǒ gěi nǐ dǎ diànhuà.",
+          "en": "I'll call you."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 8,
+      "name": "从...到 - From...To",
+      "formula": "从 + Start Point + 到 + End Point",
+      "explanation": "从 (cóng) means 'from' and 到 (dào) means 'to'. Together they indicate a range in time or space, from a starting point to an ending point.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "从这里到那里很远。",
+          "py": "Cóng zhèlǐ dào nàlǐ hěn yuǎn.",
+          "en": "It's far from here to there."
+        },
+        {
+          "zh": "从早到晚我都在工作。",
+          "py": "Cóng zǎo dào wǎn wǒ dōu zài gōngzuò.",
+          "en": "I work from morning to night."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 9,
+      "name": "就 (jiù) - Then/Just",
+      "formula": "Subject + 就 + Verb",
+      "explanation": "就 (jiù) has many meanings: 'then' (indicating sequence), 'just' (emphasis), 'as early as', or 'only'. It often emphasizes that something happens quickly, easily, or sooner than expected.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我吃完饭就去。",
+          "py": "Wǒ chī wán fàn jiù qù.",
+          "en": "I'll go right after eating."
+        },
+        {
+          "zh": "他八点就来了。",
+          "py": "Tā bā diǎn jiù lái le.",
+          "en": "He came as early as 8 o'clock."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 10,
+      "name": "一...就 - As Soon As",
+      "formula": "Subject + 一 + Verb1, 就 + Verb2",
+      "explanation": "一...就 (yī...jiù) means 'as soon as' or 'once'. It indicates that the second action happens immediately after the first action.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我一回家就吃饭。",
+          "py": "Wǒ yī huí jiā jiù chīfàn.",
+          "en": "As soon as I get home, I eat."
+        },
+        {
+          "zh": "他一看见我就笑了。",
+          "py": "Tā yī kànjiàn wǒ jiù xiào le.",
+          "en": "As soon as he saw me, he laughed."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 11,
+      "name": "虽然...还是 - Although...Still",
+      "formula": "虽然 + Concession, Subject + 还是 + Action",
+      "explanation": "虽然...还是 (suīrán...háishi) means 'although...still'. It's similar to 虽然...但是 but 还是 emphasizes that the action happens anyway despite the concession.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "虽然很累，我还是去上课了。",
+          "py": "Suīrán hěn lèi, wǒ háishi qù shàngkè le.",
+          "en": "Although tired, I still went to class."
+        },
+        {
+          "zh": "虽然下雨，他还是来了。",
+          "py": "Suīrán xià yǔ, tā háishi lái le.",
+          "en": "Although it rained, he still came."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 12,
+      "name": "动词重叠 - Brief Actions",
+      "formula": "AA / A一A / A了A / ABAB",
+      "explanation": "Verb reduplication can make an action sound brief or casual. Separable verb-object words require care: the verb, not the entire verb-object phrase, is normally reduplicated.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你看看这本书。",
+          "py": "Nǐ kànkan zhè běn shū.",
+          "en": "Take a look at this book."
+        },
+        {
+          "zh": "我们休息休息吧。",
+          "py": "Wǒmen xiūxi xiūxi ba.",
+          "en": "Let’s rest for a bit."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 13,
+      "name": "形容词重叠 - Adjective Reduplication",
+      "formula": "AA / AABB",
+      "explanation": "Reduplication can make an adjective more vivid. Use established forms rather than mechanically reduplicating every adjective.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "孩子们高高兴兴地回家了。",
+          "py": "Háizimen gāogāoxìngxìng de huí jiā le.",
+          "en": "The children went home happily."
+        },
+        {
+          "zh": "他的眼睛大大的。",
+          "py": "Tā de yǎnjing dàdà de.",
+          "en": "His eyes are big."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 14,
+      "name": "地 - Adverbial Modifier",
+      "formula": "Manner + 地 + Verb",
+      "explanation": "地 attaches a manner description to a following verb. 的 modifies nouns; 得 introduces a complement after a verb.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "她高兴地笑了。",
+          "py": "Tā gāoxìng de xiào le.",
+          "en": "She laughed happily."
+        },
+        {
+          "zh": "请慢慢地说。",
+          "py": "Qǐng mànmàn de shuō.",
+          "en": "Please speak slowly."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 15,
+      "name": "结果补语 - Result Complements",
+      "formula": "Verb + 完 / 好 / 懂 / 错 / 会",
+      "explanation": "A result complement says what an action achieves. Negate a completed result with 没有, normally omitting perfective 了.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我看完这本书了。",
+          "py": "Wǒ kàn wán zhè běn shū le.",
+          "en": "I have finished reading this book."
+        },
+        {
+          "zh": "我没听懂。",
+          "py": "Wǒ méi tīng dǒng.",
+          "en": "I did not understand what I heard."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 16,
+      "name": "趋向补语 - Direction Complements",
+      "formula": "Verb + 来 / 去 / 进 / 出 / 回 (+ 来 / 去)",
+      "explanation": "Direction complements show where an action moves. 来 is movement toward the speaker or reference point; 去 is movement away.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "请进来。",
+          "py": "Qǐng jìn lái.",
+          "en": "Please come in."
+        },
+        {
+          "zh": "他走出去了。",
+          "py": "Tā zǒu chū qù le.",
+          "en": "He walked out."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 17,
+      "name": "数量补语 - Duration and Difference",
+      "formula": "Verb (+ Object + Verb) + Duration / Adjective + Amount",
+      "explanation": "A duration follows an action. When an object is present, repeating the verb is one common way to add duration. A quantity can also state the size of a comparison.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我每天学习两个小时。",
+          "py": "Wǒ měi tiān xuéxí liǎng ge xiǎoshí.",
+          "en": "I study for two hours every day."
+        },
+        {
+          "zh": "他比我大两岁。",
+          "py": "Tā bǐ wǒ dà liǎng suì.",
+          "en": "He is two years older than me."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 18,
+      "name": "是...的 - Emphasizing Circumstances",
+      "formula": "Subject + 是 + Time / Place / Manner + Verb + 的",
+      "explanation": "Use 是…的 to focus on circumstances of an already established event. This is not a general past-tense marker.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我是昨天来的。",
+          "py": "Wǒ shì zuótiān lái de.",
+          "en": "It was yesterday that I arrived."
+        },
+        {
+          "zh": "她是坐车来的。",
+          "py": "Tā shì zuò chē lái de.",
+          "en": "She came by car."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 19,
+      "name": "还是 - Alternative Questions",
+      "formula": "A + 还是 + B?",
+      "explanation": "Use 还是 to offer alternatives in a question. A simple alternative question normally does not end with 吗.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你喝茶还是喝水？",
+          "py": "Nǐ hē chá háishi hē shuǐ?",
+          "en": "Will you drink tea or water?"
+        },
+        {
+          "zh": "我们今天去还是明天去？",
+          "py": "Wǒmen jīntiān qù háishi míngtiān qù?",
+          "en": "Shall we go today or tomorrow?"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 20,
+      "name": "快要...了 - Imminent Events",
+      "formula": "快要 / 要 / 就要 + Event + 了",
+      "explanation": "These forms describe something about to happen. 就要 can follow a specific time expression.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "快要下雨了。",
+          "py": "Kuài yào xià yǔ le.",
+          "en": "It is going to rain soon."
+        },
+        {
+          "zh": "我们明天就要回家了。",
+          "py": "Wǒmen míngtiān jiù yào huí jiā le.",
+          "en": "We are going home tomorrow."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 21,
+      "name": "让 - Causing Someone to Act",
+      "formula": "Subject + 让 / 叫 / 请 + Person + Verb",
+      "explanation": "The person after 让, 叫 or 请 is also the doer of the next action. These words express letting, telling or inviting someone to act.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "老师让我们读这本书。",
+          "py": "Lǎoshī ràng wǒmen dú zhè běn shū.",
+          "en": "The teacher asks us to read this book."
+        },
+        {
+          "zh": "我请他帮忙。",
+          "py": "Wǒ qǐng tā bāngmáng.",
+          "en": "I ask him to help."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 22,
+      "name": "的字短语 - Nominal Phrases with De",
+      "formula": "Modifier + 的",
+      "explanation": "的 can stand after a modifier when the noun is recoverable from context. Verb phrases and clauses can also modify a following noun using 的.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "这本书是我的，那本是你的。",
+          "py": "Zhè běn shū shì wǒ de, nà běn shì nǐ de.",
+          "en": "This book is mine; that one is yours."
+        },
+        {
+          "zh": "这是我昨天买的书。",
+          "py": "Zhè shì wǒ zuótiān mǎi de shū.",
+          "en": "This is the book I bought yesterday."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 23,
+      "name": "别 - Prohibitions",
+      "formula": "别 + Verb (+ 了)",
+      "explanation": "别 asks someone not to act; 别…了 often asks them to stop an ongoing action.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "别说话了。",
+          "py": "Bié shuōhuà le.",
+          "en": "Stop talking."
+        },
+        {
+          "zh": "别忘了看书。",
+          "py": "Bié wàng le kàn shū.",
+          "en": "Do not forget to read."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 24,
+      "name": "可能 - Possibility",
+      "formula": "Subject + 可能 + Predicate",
+      "explanation": "可能 expresses uncertainty about a situation. It is not the same as learned ability 会 or permission 可以.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他可能在家。",
+          "py": "Tā kěnéng zài jiā.",
+          "en": "He might be at home."
+        },
+        {
+          "zh": "明天可能下雨。",
+          "py": "Míngtiān kěnéng xià yǔ.",
+          "en": "It might rain tomorrow."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 25,
+      "name": "没有 - Negative Comparison",
+      "formula": "A + 没有 + B + Adjective",
+      "explanation": "没有 can compare two things negatively: A does not reach B’s degree of a quality. 不比 is different: it only denies being more than B.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我没有他高。",
+          "py": "Wǒ méiyǒu tā gāo.",
+          "en": "I am not as tall as him."
+        },
+        {
+          "zh": "今天没有昨天冷。",
+          "py": "Jīntiān méiyǒu zuótiān lěng.",
+          "en": "Today is not as cold as yesterday."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 26,
+      "name": "存现句 - Existing States",
+      "formula": "Place + Verb + 着 + Noun",
+      "explanation": "A location can introduce an existing state with a verb plus 着. This pattern presents what is at the location rather than locating an already known subject.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "床上坐着一个孩子。",
+          "py": "Chuáng shàng zuò zhe yí ge háizi.",
+          "en": "There is a child sitting on the bed."
+        },
+        {
+          "zh": "门口站着一个人。",
+          "py": "Ménkǒu zhàn zhe yí ge rén.",
+          "en": "There is a person standing at the entrance."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "index_in_level": 27,
+      "name": "概数 - Approximate Quantities",
+      "formula": "几 + Measure word / Number + 多 + Measure word",
+      "explanation": "几 can indicate an unspecified small number in a statement. 多 after a round number means a little more than that number.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我买了几本书。",
+          "py": "Wǒ mǎi le jǐ běn shū.",
+          "en": "I bought a few books."
+        },
+        {
+          "zh": "这里有二十多个学生。",
+          "py": "Zhèlǐ yǒu èrshí duō ge xuésheng.",
+          "en": "There are more than twenty students here."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 1,
+      "name": "被 (bèi) - Passive Voice",
+      "formula": "Subject + 被 + (Agent) + Verb",
+      "explanation": "被 (bèi) introduces the passive voice, indicating that the subject receives the action. Often used for negative or unpleasant events. The agent (doer) can be omitted.",
+      "common_mistakes": "Overusing 被. Chinese uses passive less than English. 被 often implies something unfortunate.",
+      "examples": [
+        {
+          "zh": "我的手机被他拿走了。",
+          "py": "Wǒ de shǒujī bèi tā ná zǒu le.",
+          "en": "My phone was taken away by him."
+        },
+        {
+          "zh": "他被老师叫出去了。",
+          "py": "Tā bèi lǎoshī jiào chū qù le.",
+          "en": "He was called outside by the teacher."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 2,
+      "name": "把 (bǎ) - Object Disposal",
+      "formula": "Subject + 把 + Object + Verb + Complement",
+      "explanation": "把 (bǎ) moves the object before the verb to emphasize what happens to it. Used when the action affects or changes the object in some way. The verb usually needs a complement or other element after it.",
+      "common_mistakes": "Using 把 without a complement after the verb. The verb cannot stand alone in 把 sentences.",
+      "examples": [
+        {
+          "zh": "请把门关上。",
+          "py": "Qǐng bǎ mén guān shàng.",
+          "en": "Please close the door."
+        },
+        {
+          "zh": "我把书放在桌子上了。",
+          "py": "Wǒ bǎ shū fàng zài zhuōzi shàng le.",
+          "en": "I put the book on the table."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 3,
+      "name": "越...越 - The More...The More",
+      "formula": "越 + A + 越 + B",
+      "explanation": "越...越 (yuè...yuè) expresses that as A increases, B also increases. It shows a proportional relationship between two things changing together.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "汉语越学越有意思。",
+          "py": "Hànyǔ yuè xué yuè yǒu yìsi.",
+          "en": "The more you study Chinese, the more interesting it gets."
+        },
+        {
+          "zh": "天气越来越冷了。",
+          "py": "Tiānqì yuè lái yuè lěng le.",
+          "en": "The weather is getting colder and colder."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 4,
+      "name": "如果...就 - If...Then",
+      "formula": "如果 + Condition, Subject + 就 + Result",
+      "explanation": "如果 (rúguǒ) means 'if' and introduces a conditional clause. 就 (jiù) in the main clause means 'then'. Together they form conditional sentences.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "如果明天下雨，我就不去了。",
+          "py": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù le.",
+          "en": "If it rains tomorrow, I won't go."
+        },
+        {
+          "zh": "如果你有问题，就问我。",
+          "py": "Rúguǒ nǐ yǒu wèntí, jiù wèn wǒ.",
+          "en": "If you have questions, ask me."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 5,
+      "name": "不但...而且 - Not Only...But Also",
+      "formula": "Subject + 不但 + A, 而且 + B",
+      "explanation": "不但...而且 (búdàn...érqiě) connects two related points, with the second point being an addition to or escalation of the first. Similar to 'not only...but also' in English.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他不但会说汉语，而且说得很好。",
+          "py": "Tā búdàn huì shuō Hànyǔ, érqiě shuō de hěn hǎo.",
+          "en": "He not only can speak Chinese, but speaks it well."
+        },
+        {
+          "zh": "这个菜不但好吃，而且便宜。",
+          "py": "Zhège cài búdàn hǎochī, érqiě piányi.",
+          "en": "This dish is not only delicious but also cheap."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 6,
+      "name": "先...再 - First...Then",
+      "formula": "先 + Action1, 再 + Action2",
+      "explanation": "先...再 (xiān...zài) indicates sequence of actions, meaning 'first do A, then do B'. It's used to describe planned or logical order of activities.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我先吃饭，再做作业。",
+          "py": "Wǒ xiān chīfàn, zài zuò zuòyè.",
+          "en": "I'll eat first, then do homework."
+        },
+        {
+          "zh": "先读一遍，再写下来。",
+          "py": "Xiān dú yí biàn, zài xiě xià lái.",
+          "en": "First read it once, then write it down."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 7,
+      "name": "除了...以外 - Besides/Except",
+      "formula": "除了 + X + 以外, Subject + 都/也 + Verb",
+      "explanation": "除了...以外 (chúle...yǐwài) means 'besides' or 'except'. With 都, it means 'except for X, everyone/everything...'. With 也, it means 'besides X, also...'.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "除了他以外，大家都来了。",
+          "py": "Chúle tā yǐwài, dàjiā dōu lái le.",
+          "en": "Except for him, everyone came."
+        },
+        {
+          "zh": "除了汉语以外，我也学数学。",
+          "py": "Chúle Hànyǔ yǐwài, wǒ yě xué shùxué.",
+          "en": "Besides Chinese, I also study math."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 8,
+      "name": "对...来说 - For/To Someone",
+      "formula": "对 + Person + 来说, Sentence",
+      "explanation": "对...来说 (duì...lái shuō) means 'for someone' or 'as far as someone is concerned'. It introduces a perspective or viewpoint.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "对我来说，汉语不难。",
+          "py": "Duì wǒ lái shuō, Hànyǔ bù nán.",
+          "en": "For me, Chinese isn't difficult."
+        },
+        {
+          "zh": "对他来说，这是最重要的事。",
+          "py": "Duì tā lái shuō, zhè shì zuì zhòngyào de shì.",
+          "en": "For him, this is the most important thing."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 9,
+      "name": "可能补语 - Potential Complements",
+      "formula": "Verb + 得 / 不 + Result or Direction",
+      "explanation": "Potential complements express whether a result can be achieved. Their negative form uses 不 inside the complement.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我听得懂。",
+          "py": "Wǒ tīng de dǒng.",
+          "en": "I can understand what I hear."
+        },
+        {
+          "zh": "这本书我看不完。",
+          "py": "Zhè běn shū wǒ kàn bu wán.",
+          "en": "I cannot finish reading this book."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 10,
+      "name": "越来越 - Increasing Change",
+      "formula": "Subject + 越来越 + Adjective",
+      "explanation": "越来越 describes a quality changing progressively over time. Do not insert 很 between 越来越 and the adjective.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "天气越来越冷了。",
+          "py": "Tiānqì yuè lái yuè lěng le.",
+          "en": "The weather is getting colder and colder."
+        },
+        {
+          "zh": "他的汉语越来越好了。",
+          "py": "Tā de Hànyǔ yuè lái yuè hǎo le.",
+          "en": "His Chinese is getting better and better."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 11,
+      "name": "一样 - Equal Comparison",
+      "formula": "A + 跟 + B + 一样 (+ Adjective)",
+      "explanation": "跟…一样 compares equality. 不一样 indicates difference. 不比 means not more than, and is not the same as 没有 in every context.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我的书跟你的一样。",
+          "py": "Wǒ de shū gēn nǐ de yíyàng.",
+          "en": "My book is the same as yours."
+        },
+        {
+          "zh": "他跟我一样高。",
+          "py": "Tā gēn wǒ yíyàng gāo.",
+          "en": "He is as tall as me."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 12,
+      "name": "一边...一边 - Simultaneous Actions",
+      "formula": "Subject + 一边 + Action A + 一边 + Action B",
+      "explanation": "Use 一边…一边 for two actions occurring at the same time.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他一边走路一边说话。",
+          "py": "Tā yìbiān zǒulù yìbiān shuōhuà.",
+          "en": "He talks while walking."
+        },
+        {
+          "zh": "她一边做饭一边听音乐。",
+          "py": "Tā yìbiān zuòfàn yìbiān tīng yīnyuè.",
+          "en": "She listens to music while cooking."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 13,
+      "name": "又...又 - Two Qualities",
+      "formula": "Subject + 又 + Quality A + 又 + Quality B",
+      "explanation": "又…又 joins two coexisting qualities or actions. This is the level-three construction; 既…又 is introduced at level four.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "这个苹果又大又甜。",
+          "py": "Zhège píngguǒ yòu dà yòu tián.",
+          "en": "This apple is both big and sweet."
+        },
+        {
+          "zh": "这家饭店的菜又便宜又好吃。",
+          "py": "Zhè jiā fàndiàn de cài yòu piányi yòu hǎochī.",
+          "en": "The food at this restaurant is inexpensive and tasty."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 14,
+      "name": "只有...才 - Necessary Conditions",
+      "formula": "只有 + Condition + 才 + Result",
+      "explanation": "只有…才 gives a necessary condition: the result requires that condition. It differs from 只要…就, which presents a sufficient condition.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "只有认真学习，才能学好汉语。",
+          "py": "Zhǐyǒu rènzhēn xuéxí, cái néng xué hǎo Hànyǔ.",
+          "en": "Only by studying carefully can you learn Chinese well."
+        },
+        {
+          "zh": "只有他知道，我才问他。",
+          "py": "Zhǐyǒu tā zhīdào, wǒ cái wèn tā.",
+          "en": "Only if he knows will I ask him."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 15,
+      "name": "只要...就 - Sufficient Conditions",
+      "formula": "只要 + Condition + 就 + Result",
+      "explanation": "只要…就 says that meeting a condition is enough for the result.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "只要有时间，我就去。",
+          "py": "Zhǐyào yǒu shíjiān, wǒ jiù qù.",
+          "en": "As long as I have time, I will go."
+        },
+        {
+          "zh": "只要你喜欢，就可以买。",
+          "py": "Zhǐyào nǐ xǐhuan, jiù kěyǐ mǎi.",
+          "en": "As long as you like it, you can buy it."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 16,
+      "name": "为了 - Purpose",
+      "formula": "为了 + Purpose + Action",
+      "explanation": "为了 introduces the purpose of an action. It answers what the action aims to achieve, rather than what caused it.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "为了学好汉语，我每天练习。",
+          "py": "Wèile xué hǎo Hànyǔ, wǒ měi tiān liànxí.",
+          "en": "To learn Chinese well, I practice every day."
+        },
+        {
+          "zh": "他为了考试认真复习。",
+          "py": "Tā wèile kǎoshì rènzhēn fùxí.",
+          "en": "He reviews carefully for the exam."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 17,
+      "name": "一...也不 - Emphatic Negation",
+      "formula": "一 + Measure word + Noun + 也/都 + 不/没 / 一点儿也不",
+      "explanation": "Place a minimum quantity before 也/都 and a negative predicate to emphasize none or not at all.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我一本书也没买。",
+          "py": "Wǒ yì běn shū yě méi mǎi.",
+          "en": "I did not buy a single book."
+        },
+        {
+          "zh": "我一点儿也不累。",
+          "py": "Wǒ yìdiǎnr yě bù lèi.",
+          "en": "I am not tired at all."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 18,
+      "name": "疑问词任指 - Any and Every",
+      "formula": "Question word + 都 + Predicate",
+      "explanation": "Question words can mean any or every in a non-question, often followed by 都. This is different from asking for information.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "谁都可以来。",
+          "py": "Shéi dōu kěyǐ lái.",
+          "en": "Anyone can come."
+        },
+        {
+          "zh": "我什么都想学。",
+          "py": "Wǒ shénme dōu xiǎng xué.",
+          "en": "I want to learn everything."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 19,
+      "name": "以前和以后 - Before and After",
+      "formula": "Event + 以前 / 以后",
+      "explanation": "以前 and 以后 can follow an event to locate another action in time.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "吃饭以前要洗手。",
+          "py": "Chīfàn yǐqián yào xǐ shǒu.",
+          "en": "Wash your hands before eating."
+        },
+        {
+          "zh": "下课以后我们去图书馆。",
+          "py": "Xiàkè yǐhòu wǒmen qù túshūguǎn.",
+          "en": "We go to the library after class."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 20,
+      "name": "应该 - Obligation and Willingness",
+      "formula": "Subject + 应该 / 得 / 愿意 + Verb",
+      "explanation": "应该 expresses what ought to happen; 得 (děi) expresses a need or obligation. 愿意 describes willingness. 不用 and 不必 mean that an action is unnecessary.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你应该早点儿休息。",
+          "py": "Nǐ yīnggāi zǎo diǎnr xiūxi.",
+          "en": "You should rest earlier."
+        },
+        {
+          "zh": "我愿意帮助你。",
+          "py": "Wǒ yuànyì bāngzhù nǐ.",
+          "en": "I am willing to help you."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 21,
+      "name": "不是...吗 - Rhetorical Questions",
+      "formula": "不是 + Statement + 吗?",
+      "explanation": "A rhetorical 不是…吗 question reminds the listener of something expected or already known. Tone and context distinguish it from a genuine question.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你不是认识他吗？",
+          "py": "Nǐ bú shì rènshi tā ma?",
+          "en": "Don’t you know him?"
+        },
+        {
+          "zh": "我们不是说好了吗？",
+          "py": "Wǒmen bú shì shuō hǎo le ma?",
+          "en": "Hadn’t we agreed?"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 22,
+      "name": "程度补语 - Degree Complements",
+      "formula": "Adjective + 得很 / 极了 / 坏了",
+      "explanation": "These complements follow the adjective or verb and intensify its degree. 极了 is very strong; 坏了 commonly signals an extreme physical or emotional effect.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "今天热得很。",
+          "py": "Jīntiān rè de hěn.",
+          "en": "It is very hot today."
+        },
+        {
+          "zh": "这个菜好吃极了。",
+          "py": "Zhège cài hǎochī jí le.",
+          "en": "This dish is extremely delicious."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 23,
+      "name": "趋向引申 - Extended Direction Complements",
+      "formula": "Verb + 起来 / 下去 / 下来",
+      "explanation": "Direction complements can have extended meanings: 起来 can signal beginning; 下去 can signal continuing; 下来 can signal recording or retaining a result.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他笑起来了。",
+          "py": "Tā xiào qǐ lái le.",
+          "en": "He started laughing."
+        },
+        {
+          "zh": "请把这个字写下来。",
+          "py": "Qǐng bǎ zhège zì xiě xià lái.",
+          "en": "Please write this character down."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 24,
+      "name": "结果扩展 - Further Result Complements",
+      "formula": "Verb + 到 / 住 / 走 / 上",
+      "explanation": "These complements specify reaching, retaining, removing or attaching as results. Learn the verb and result together.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "我找到手机了。",
+          "py": "Wǒ zhǎo dào shǒujī le.",
+          "en": "I have found my phone."
+        },
+        {
+          "zh": "我记住你的名字了。",
+          "py": "Wǒ jì zhù nǐ de míngzi le.",
+          "en": "I have remembered your name."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 25,
+      "name": "动作间隔 - Elapsed Time",
+      "formula": "Verb + 了 + Duration (+ 了)",
+      "explanation": "An event followed by a duration may describe the time since it happened. Distinguish this from an activity continuing for that duration by the meaning of the verb and context.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他离开三天了。",
+          "py": "Tā líkāi sān tiān le.",
+          "en": "It has been three days since he left."
+        },
+        {
+          "zh": "我们结婚两年了。",
+          "py": "Wǒmen jiéhūn liǎng nián le.",
+          "en": "We have been married for two years."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 26,
+      "name": "伴随和重动 - Accompaniment and Repeated Verbs",
+      "formula": "Verb + 着 + Verb / Verb + Object + Verb + Complement",
+      "explanation": "着 can mark a state accompanying another action. Repeating a verb after its object lets a complement describe that activity.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "他坐着看书。",
+          "py": "Tā zuò zhe kàn shū.",
+          "en": "He sits reading a book."
+        },
+        {
+          "zh": "她说汉语说得很好。",
+          "py": "Tā shuō Hànyǔ shuō de hěn hǎo.",
+          "en": "She speaks Chinese very well."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 27,
+      "name": "或者和一会儿 - Alternatives and Alternation",
+      "formula": "或者…或者… / 一会儿…一会儿…",
+      "explanation": "或者 offers alternatives in a statement. 一会儿…一会儿… describes changes between actions or states.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你可以坐车或者走路去。",
+          "py": "Nǐ kěyǐ zuò chē huòzhě zǒulù qù.",
+          "en": "You can go by car or on foot."
+        },
+        {
+          "zh": "他一会儿看书，一会儿写字。",
+          "py": "Tā yíhuìr kàn shū, yíhuìr xiě zì.",
+          "en": "He reads for a while, then writes for a while."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 28,
+      "name": "的话 - Conditional Topic",
+      "formula": "Condition + 的话 + 就 + Result",
+      "explanation": "的话 marks a proposed condition. It often follows a full clause and pairs with 就 in the result.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "你有时间的话，就来我家吧。",
+          "py": "Nǐ yǒu shíjiān de huà, jiù lái wǒ jiā ba.",
+          "en": "If you have time, come to my home."
+        },
+        {
+          "zh": "下雨的话，我们就在家学习。",
+          "py": "Xià yǔ de huà, wǒmen jiù zài jiā xuéxí.",
+          "en": "If it rains, we will study at home."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 29,
+      "name": "存现变化 - Appearance and Disappearance",
+      "formula": "Place + Verb + Result/Direction + 了 + Noun",
+      "explanation": "A place can introduce something appearing or disappearing. Result and direction complements make the change clear.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "学校里来了一位新老师。",
+          "py": "Xuéxiào lǐ lái le yí wèi xīn lǎoshī.",
+          "en": "A new teacher arrived at the school."
+        },
+        {
+          "zh": "车上走下来三个人。",
+          "py": "Chē shàng zǒu xià lái sān ge rén.",
+          "en": "Three people stepped down from the vehicle."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 30,
+      "name": "比较扩展 - Extended Comparisons",
+      "formula": "A + 比 + B + 更/还 + Adjective / A + 不比 + B + Adjective",
+      "explanation": "更 and 还 can intensify a comparison. 不比 denies a greater degree; it does not necessarily assert a smaller degree. A quantity can also describe how much earlier or later an action happens.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "今天比昨天更冷。",
+          "py": "Jīntiān bǐ zuótiān gèng lěng.",
+          "en": "Today is even colder than yesterday."
+        },
+        {
+          "zh": "他比我早来十分钟。",
+          "py": "Tā bǐ wǒ zǎo lái shí fēnzhōng.",
+          "en": "He arrived ten minutes earlier than me."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "index_in_level": 31,
+      "name": "量词重叠 - Repeated Quantifiers",
+      "formula": "Measure word + Measure word / Number + Measure word repeated",
+      "explanation": "Repeating a measure word can mean every item. Repeating a number-measure phrase can describe doing something one group at a time.",
+      "common_mistakes": "",
+      "examples": [
+        {
+          "zh": "这些学生个个都很认真。",
+          "py": "Zhèxiē xuésheng gègè dōu hěn rènzhēn.",
+          "en": "Every one of these students is conscientious."
+        },
+        {
+          "zh": "请一个一个地进来。",
+          "py": "Qǐng yí ge yí ge de jìn lái.",
+          "en": "Please come in one at a time."
+        }
+      ]
+    }
+  ]
+}
