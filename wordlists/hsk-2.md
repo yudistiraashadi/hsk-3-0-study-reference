@@ -2,7 +2,7 @@
 
 Complete HSK 3.0 Level 2 Mandarin Chinese word list with Simplified Chinese, Traditional variants, tone-marked Pinyin, English meanings, and parts of speech.
 
-- Interactive searchable list + browser Chinese TTS audio: https://xuechinese.yudis.dev/hsk/wordlist/hsk-2/
+- Interactive searchable list + browser Chinese TTS audio: https://xuechinese.yudis.dev/hsk/hsk-2/words/
 - CSV download (Anki-ready): [`data/hsk-2-words.csv`](../data/hsk-2-words.csv)
 - JSON download: [`data/hsk-2-words.json`](../data/hsk-2-words.json)
 

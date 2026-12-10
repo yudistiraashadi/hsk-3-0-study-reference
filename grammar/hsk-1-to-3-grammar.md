@@ -2,7 +2,7 @@
 
 All 90 explicit Mandarin Chinese grammar patterns across HSK 3.0 Levels 1, 2, and 3, with structural formulas, explanations, and bilingual example sentences.
 
-- Interactive web reference with Chinese TTS audio: https://xuechinese.yudis.dev/hsk/grammar/
+- Interactive web reference with Chinese TTS audio: https://xuechinese.yudis.dev/guides/hsk-grammar-patterns/
 - JSON dataset: [`data/hsk-1-to-3-grammar-90-patterns.json`](../data/hsk-1-to-3-grammar-90-patterns.json)
 - CSV dataset: [`data/hsk-1-to-3-grammar-90-patterns.csv`](../data/hsk-1-to-3-grammar-90-patterns.csv)
 

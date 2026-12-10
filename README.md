@@ -37,9 +37,9 @@ Maintained by **[Xue Chinese](https://xuechinese.yudis.dev/)** — an independen
 If you want browser Chinese TTS audio, interactive dialogues with independent Pinyin ON/OFF and English ON/OFF toggles, or guided HSK 3.0 mock exams:
 
 - **Searchable HSK 3.0 Word Lists (with TTS audio):** https://xuechinese.yudis.dev/hsk/wordlist/
-- **Interactive HSK 3.0 Grammar Library:** https://xuechinese.yudis.dev/hsk/grammar/
+- **HSK 3.0 Grammar Patterns Guide (All 90 Patterns):** https://xuechinese.yudis.dev/guides/hsk-grammar-patterns/
 - **Free 10-Question HSK 3.0 Level Check:** https://xuechinese.yudis.dev/hsk-practice/level-check/
-- **HSK 3.0 Transition Guide (Dec 13, 2026):** https://xuechinese.yudis.dev/guides/hsk-3-0-launch-date-2026/
+- **HSK 3.0 Syllabus & Transition Guide (Dec 13, 2026):** https://xuechinese.yudis.dev/guides/hsk-3-0/
 - **iPhone & iPad App:** https://apps.apple.com/us/app/xue-chinese-learn-hsk-3-0/id6824436440
 - **Android App:** https://play.google.com/store/apps/details?id=com.otomindo.xuechinese
 
