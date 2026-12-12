@@ -25,6 +25,12 @@ Maintained by **[Xue Chinese](https://xuechinese.yudis.dev/)** — an independen
 | HSK 2 | 300 | 500 | 200 | 27 |
 | HSK 3 | 600 | 1,000 | 500 | 31 |
 
+## One-Click Anki Deck Download (.apkg)
+
+Download the ready-to-import Anki package with all **1,000 HSK 1–3 words** pre-organized into 3 subdecks (`HSK 1`, `HSK 2`, `HSK 3`), styled light/dark cards, Simplified + Traditional variants, tone-marked Pinyin, English, part of speech, and links to free browser TTS audio:
+
+- **Direct `.apkg` file:** [`anki/hsk-3-0-levels-1-to-3-xue-chinese.apkg`](anki/hsk-3-0-levels-1-to-3-xue-chinese.apkg) (or download from [GitHub Releases](https://github.com/yudistiraashadi/hsk-3-0-study-reference/releases/latest))
+
 ## Quick Import into Anki
 
 1. Download `data/hsk-1-words.csv` (or `hsk-2-words.csv`, `hsk-3-words.csv`, or `hsk-1-to-3-all-1000-words.csv`).
